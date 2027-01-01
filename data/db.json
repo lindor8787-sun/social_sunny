@@ -1,25 +1,150 @@
 {
- "updated_at": "2027-01-01T03:13:57.440594+08:00",
+ "updated_at": "2027-01-01T15:46:30.640962+08:00",
  "seed_note": "這是隨專案附上的種子資料（部分為實際抓取的真實條目），讓你在還沒設定 GitHub Actions 前打開就看得到東西。跑過一次 workflow 後會被完整的即時資料覆蓋。",
  "status": {
   "ok": [
    "公視新聞",
    "TechNews 科技新報",
    "TechOrange 科技報橘",
+   "經理人 Managertoday",
    "農業部菜價"
   ],
-  "failed": [
-   "經理人 Managertoday"
-  ]
+  "failed": []
  },
  "feeds": {
   "news": {
    "name": "時事",
    "source": "公視新聞",
    "url": "https://news.pts.org.tw/xml/newsfeed.xml",
-   "updated_at": "2027-01-01T03:11:57.173760+08:00",
+   "updated_at": "2027-01-01T15:45:12.078969+08:00",
    "ok": true,
    "items": [
+    {
+     "id": "c975064f5a66",
+     "title": "愛心卡限本人使用 違者須補票再付50倍違約金",
+     "link": "https://news.pts.org.tw/article/842633",
+     "date": "2027-01-01T15:24:53+08:00",
+     "summary": "台北市民符合特定資格，即可申請「敬老卡」或「愛心卡」，每個月享有免費點數乘車。不過近期有網友分享，自己的愛心卡從11月到12月，有一半以上都是家人刷的，因為家人認為不用完浪費。不過愛心卡借人使用已經違規，北捷獲報後也報警處理。",
+     "source": "公視新聞",
+     "added_date": "2027-01-01T15:45:12.078948+08:00"
+    },
+    {
+     "id": "e660594afc1e",
+     "title": "全國多家醫院迎接元旦寶寶 2026新生兒估計跌破10萬人",
+     "link": "https://news.pts.org.tw/article/842636",
+     "date": "2027-01-01T15:03:25+08:00",
+     "summary": "2027年第1日，全台多家醫院有元旦寶寶來報到，台安醫院上午就有1名元旦寶寶自然產，也是新手爸媽結婚10週年迎來的第1個孩子。不過台灣整體新生兒數量卻持續下探，有婦產科醫師憂心，少子女化危機持續惡化，去（2026）年整體新生兒人數恐怕跌破10萬人大關。",
+     "source": "公視新聞",
+     "added_date": "2027-01-01T15:45:12.078946+08:00"
+    },
+    {
+     "id": "a3b4935513e7",
+     "title": "污染疑慮成為選舉攻防焦點 賴指示移走水庫光電板",
+     "link": "https://news.pts.org.tw/article/842634",
+     "date": "2027-01-01T15:02:58+08:00",
+     "summary": "總統賴清德今（1）日的新年談話談到水庫光電板，這也成為九合一選舉最後攻防議題。他說已經指示行政院，研究把水庫光電板移到滯洪池或適合的地方。監督施政聯盟認為，民生水庫本來就不該裝設光電板；也有環保律師認為，這是在打壓綠能。",
+     "source": "公視新聞",
+     "added_date": "2027-01-01T15:45:12.078947+08:00"
+    },
+    {
+     "id": "d7f3ee2a07fa",
+     "title": "倫敦眼煙火、凱旋門光雕秀 歐洲各地城市喜迎2027",
+     "link": "https://news.pts.org.tw/article/842638",
+     "date": "2027-01-01T14:42:47+08:00",
+     "summary": "歐洲各大城市陸續以璀璨煙火迎接2027年，從倫敦眼、巴黎凱旋門、柏林布蘭登堡門，到馬德里太陽門廣場、雅典衛城及羅馬競技場，跨年人潮在音樂、燈光與煙火中迎接新年到來。法國總統馬克宏也發表任內最後一次新年談話，而美國東岸的紐約將在台灣時間下午1時迎來跨年倒數。",
+     "source": "公視新聞",
+     "added_date": "2027-01-01T15:45:12.078944+08:00"
+    },
+    {
+     "id": "d18d7f094ec2",
+     "title": "竹山紫南宮元旦發羊年錢母 湧逾10萬人排隊長達7公里",
+     "link": "https://news.pts.org.tw/article/842637",
+     "date": "2027-01-01T14:42:16+08:00",
+     "summary": "今（1）日是2027年元旦，南投竹山紫南宮一早就湧入超過10萬人潮，排隊隊伍超過7公里，大家都要來領羊年招財錢母；另外在台中，新任市長何欣純也舉行上任後的首場元旦升旗典禮，吸引近2萬名民眾共襄盛舉。",
+     "source": "公視新聞",
+     "added_date": "2027-01-01T15:45:12.078945+08:00"
+    },
+    {
+     "id": "cb840c26d8fe",
+     "title": "連假首日國道車潮湧現 天氣偏冷下週一回溫",
+     "link": "https://news.pts.org.tw/article/842643",
+     "date": "2027-01-01T13:57:30+08:00",
+     "summary": "元旦連假第1天，高公局表示，目前國道5號南向，已開始出現車潮，預計要到晚間6時才會紓解。至於天氣部分，因大陸冷氣團影響，元旦到週日天氣都偏冷，除了下週一白天回溫，下週二開始，另一波冷空氣影響，溫度又開始下降，週三強烈大陸冷氣團南下還會更冷，尤其是下週四晚間到下週五清晨，台南以北和東半部地區，有可能出現10°C以下低溫。",
+     "source": "公視新聞",
+     "added_date": "2027-01-01T15:45:12.078942+08:00"
+    },
+    {
+     "id": "c7ed99ab4666",
+     "title": "俄烏48小時新年停火 新一輪換俘700人",
+     "link": "https://news.pts.org.tw/article/842641",
+     "date": "2027-01-01T13:56:58+08:00",
+     "summary": "俄羅斯與烏克蘭48小時跨年停火，去（2026）年12月31日起生效，雖然雙方都指控對方有違規舉動，但大規模無人機與飛彈攻擊大致停歇，雙方也完成新一輪共700名戰俘交換。",
+     "source": "公視新聞",
+     "added_date": "2027-01-01T15:45:12.078943+08:00"
+    },
+    {
+     "id": "f249001fbcef",
+     "title": "總統元旦肯定台灣經濟成長 強調台灣、中國製造勿混為一談",
+     "link": "https://news.pts.org.tw/article/842646",
+     "date": "2027-01-01T13:35:35+08:00",
+     "summary": "2027年第一天，總統賴清德的元旦談話，以「實力守護和平、繁榮照顧人民」為主軸，也直球回應、美國總統川普（Donald Trump）近期的說法，強調「台灣製造和中國製造截然不同，不可混為一談」。至於兩岸關係部分，賴總統重申願意與中國進行健康有序的交流，也對台灣有信心、有能力維護主權。",
+     "source": "公視新聞",
+     "added_date": "2027-01-01T15:45:12.078934+08:00"
+    },
+    {
+     "id": "61d445d5fffb",
+     "title": "藍綠共同出席總統府升旗典禮 賴總統與韓院長握手致意",
+     "link": "https://news.pts.org.tw/article/842645",
+     "date": "2027-01-01T13:35:05+08:00",
+     "summary": "元旦總統府升旗典禮，總統賴清德、行政院長卓榮泰、立法院長韓國瑜跟國民黨主席鄭麗文都有出席，賴總統進場有跟韓國瑜握手致意，不過跟鄭麗文因為距離較遠，兩人沒有互動。典禮後，鄭麗文表達希望朝野和解，共同承擔台灣的未來；民眾黨主席黃國昌則向執政黨喊話，不要製造對立衝突。",
+     "source": "公視新聞",
+     "added_date": "2027-01-01T15:45:12.078938+08:00"
+    },
+    {
+     "id": "9f7c2d9b45b1",
+     "title": "睽違5年元旦日出再現 阿里山遊客清晨一睹曙光",
+     "link": "https://news.pts.org.tw/article/842644",
+     "date": "2027-01-01T13:34:34+08:00",
+     "summary": "迎接2027年第一道曙光，屏東恆春、嘉義阿里山等景點都湧入遊客。阿里山今（2027）年天候穩定，清晨7時3分左右，天色變亮，曙光從玉山群峰出現，讓當地睽違5年後看到元旦日出，不過，恆春半島就沒這麼幸運，1日清晨5時許當地下大雨，加上雲層過厚，讓原本期待在本島平地最早日出地點迎接新年的遊客撲空。",
+     "source": "公視新聞",
+     "added_date": "2027-01-01T15:45:12.078940+08:00"
+    },
+    {
+     "id": "7d1251539300",
+     "title": "總統賴清德2027元旦談話 談台美關係強調「台灣就是台灣」",
+     "link": "https://news.pts.org.tw/article/842621",
+     "date": "2027-01-01T12:51:24+08:00",
+     "summary": "總統賴清德1月1日發表元旦文告，除了回顧2026年的全球局勢變化、台灣經濟成長之外，也回應美國總統川普（Donald Trump）關於「台灣就是中國」的說法，認為不可以把台灣製造和中國製造混為一談，強調「台灣就是台灣，中國就是中國。」",
+     "source": "公視新聞",
+     "added_date": "2027-01-01T15:45:12.078949+08:00"
+    },
+    {
+     "id": "ba105565919f",
+     "title": "元旦表演熱情民眾共襄盛舉 藍綠朝野官員齊聚府前升旗",
+     "link": "https://news.pts.org.tw/article/842616",
+     "date": "2027-01-01T09:25:25+08:00",
+     "summary": "迎接2027年，總統府舉行元旦升旗典禮，今（2027）年以「守護和平、你我一起」為主題，由於現場不時飄著小雨，但仍有不少人來共襄盛舉，而國民黨主席鄭麗文則是連續兩年都有親自出席府前升旗。",
+     "source": "公視新聞",
+     "added_date": "2027-01-01T15:45:12.078951+08:00"
+    },
+    {
+     "id": "5c5e6eb91d63",
+     "title": "全球跨年晚會規模升級 雪梨9公噸煙火、曼谷燈光秀",
+     "link": "https://news.pts.org.tw/article/842610",
+     "date": "2027-01-01T09:07:41+08:00",
+     "summary": "全球正式跨入2027年，由太平洋島國吉里巴斯率先揭開序幕後，這場橫跨時區的慶典，今年大打規格戰。澳洲雪梨祭出超過9公噸煙火吸引百萬人潮，香港維多利亞港更以史上最長15分鐘、超過5萬枚煙火刷新紀錄，日韓與泰國則結合無人機編隊，在科技與百年敲鐘傳統的交織下，帶領全球熱鬧迎新。",
+     "source": "公視新聞",
+     "added_date": "2027-01-01T15:45:12.078952+08:00"
+    },
+    {
+     "id": "cdb231c3606e",
+     "title": "金曲煙火熱情迎接2027 台北信義逾12萬人冒雨跨年",
+     "link": "https://news.pts.org.tw/article/842620",
+     "date": "2027-01-01T08:14:38+08:00",
+     "summary": "告別2026、迎接2027年。全台各地跨年民眾熱情倒數！台北雖然下起雨仍有超過12萬人湧入，與台北101長達6分鐘的主題煙火，一同迎接新年；高雄跨年晚會除了有超過5小時的歌手接力演唱、璀璨煙火，更搭配韓國男團BTS防彈少年團的經典歌曲施放。東台灣的台東跨年晚會也吸引超過10萬人，在金曲卡司與600秒璀璨煙火中迎接嶄新的一年。",
+     "source": "公視新聞",
+     "added_date": "2027-01-01T15:45:12.078950+08:00"
+    },
     {
      "id": "354ce5b43a1f",
      "title": "中央禁廚餘養豬半價補助廚餘機 中市宣布加碼10%、北市15%",
@@ -433,132 +558,6 @@
      "summary": "觀光署統計，今（2026）年1到11月國人出國1965萬多人次，來台旅客有780萬多人次，相差2.5倍。要吸引外國旅客來台，可能需要再多宣傳。台東縣這2日迎來東南亞包機團，昨（29）日有泰國團150多人，今（30）日再帶來馬來西亞50名遊客，除了被跨年活動吸引，也有人要來看東部風景；縣府認為，這是今年到國外宣傳發揮功效。",
      "source": "公視新聞",
      "added_date": "2026-12-31T03:42:41.457666+08:00"
-    },
-    {
-     "id": "8cf3a5916111",
-     "title": "在海拔3800公尺雪山高空走繩 吳冠緯跨280公尺創高度紀錄",
-     "link": "https://news.pts.org.tw/article/842384",
-     "date": "2026-12-30T21:38:46+08:00",
-     "summary": "走繩者吳冠緯挑戰海拔超過3800公尺的雪山主峰，跨越280公尺抵達北稜角，創下台灣走繩高度的新紀錄。他表示，希望透過這項新興運動，讓世界看見台灣壯麗山景之美。目前走繩已被運動部列為新興運動，走繩協會指出，未來也會持續完善安全指引及相關人力，推動運動普及。",
-     "source": "公視新聞",
-     "added_date": "2026-12-31T03:42:41.457663+08:00"
-    },
-    {
-     "id": "9f6fe65ea1aa",
-     "title": "跨年處處煙火巨響嚇壞毛小孩 歐洲機場開放狗狗「避難」",
-     "link": "https://news.pts.org.tw/article/842410",
-     "date": "2026-12-30T21:38:11+08:00",
-     "summary": "跨年煙火明（31）日晚間即將登場，但是家裡養寵物的人都知道毛小孩經常會被響亮的炮竹聲嚇壞，要把牠們帶到哪裡好呢？歐洲有幾座機場很貼心，開放主人在跨年夜把狗狗帶到航廈來避風頭。",
-     "source": "公視新聞",
-     "added_date": "2026-12-31T03:42:41.457654+08:00"
-    },
-    {
-     "id": "b28bca8622aa",
-     "title": "光華日報創刊116年停印晚報 轉向影音AI應用為報業找出路",
-     "link": "https://news.pts.org.tw/article/842426",
-     "date": "2026-12-30T21:25:42+08:00",
-     "summary": "馬來西亞《光華日報》由孫中山1910年在檳城推動創刊，至今已有116年歷史。從早期傳播革命理念，到馬來亞獨立後，轉型為當地華人與政府溝通的橋梁，如今面對紙媒市場萎縮，《光華日報》在今（2026）年8月底停印晚報，積極轉向影音與AI應用，為百年報業尋找新出路。",
-     "source": "公視新聞",
-     "added_date": "2026-12-31T03:42:41.457640+08:00"
-    },
-    {
-     "id": "553463729031",
-     "title": "基隆公辦民營天外天焚化廠 擬明年調漲處理費20%",
-     "link": "https://news.pts.org.tw/article/842427",
-     "date": "2026-12-30T21:25:03+08:00",
-     "summary": "隨著經營成本調漲，基隆公辦民營的天外天焚化廠規劃明（2027）年起，將廢棄物處理費調漲20%。雖然基隆市府還未正式核定，不過清運業者直言，如果確定調漲，成本恐怕會轉嫁給客戶；餐飲業者也表示，垃圾處理費調高，經營會越來越辛苦。",
-     "source": "公視新聞",
-     "added_date": "2026-12-31T03:42:41.457632+08:00"
-    },
-    {
-     "id": "97227fa0dda9",
-     "title": "日本新年返鄉潮各大新幹線客滿 氣象廳警告海元旦迎警報級大雪",
-     "link": "https://news.pts.org.tw/article/842425",
-     "date": "2026-12-30T21:10:16+08:00",
-     "summary": "新幹線車站裡人潮滿滿，全都是準備返鄉過節的民眾。返鄉回福岡縣學童表示，「想回故鄉跟阿公玩接球遊戲。」返鄉回德島縣民眾說，「今日因為有許多證照考試，因此忙著準備考試，今日就要返鄉好好休息一下。」不只返鄉人潮擠滿月台，各大車站大廳內，也滿是迎接孫子、孫女的銀髮族群。日本每年從12月29日開始，到隔年1月3日，是歲末年初的跨年假期，各大新幹線所有列車幾乎每班車都滿…",
-     "source": "公視新聞",
-     "added_date": "2026-12-31T03:42:41.457641+08:00"
-    },
-    {
-     "id": "af6dc315cd13",
-     "title": "入境旅客怨桃機行李提領延誤 桃勤：遇員工A流請假缺勤34人",
-     "link": "https://news.pts.org.tw/article/842423",
-     "date": "2026-12-30T21:03:20+08:00",
-     "summary": "桃園國際機場昨（29）晚發生行李提領延誤，許多入境旅客在社群媒體抱怨行李轉盤大塞車。機場公司清查確認，硬體設備正常，問題出在地勤作業人力不足。對此，負責的桃園航勤說明，當天受A型流感影響加上臨時請假，缺勤高達34人，又碰上客機晚到，導致人力超負荷；今（30）日下午交通部長也到機場視察。",
-     "source": "公視新聞",
-     "added_date": "2026-12-31T03:42:41.457644+08:00"
-    },
-    {
-     "id": "c1a914bec861",
-     "title": "德安航空蘭嶼客機卡停機坪 同機型1個月內兩度異常",
-     "link": "https://news.pts.org.tw/article/842424",
-     "date": "2026-12-30T21:02:41+08:00",
-     "summary": "德安航空今（30）日下午1時許傳出，一架19人座的同機型加班客機，從蘭嶼準備飛往台東時，疑因鼻輪轉向系統機械異常，導致飛機卡在停機坪上無法移動。所幸機上19名乘客及2名機師都沒有受傷。",
-     "source": "公視新聞",
-     "added_date": "2026-12-31T03:42:41.457643+08:00"
-    },
-    {
-     "id": "6339bf22aa46",
-     "title": "連鎖超市攜手銀行「跨業防詐」 業者揭門市客群逾半50歲易中招",
-     "link": "https://news.pts.org.tw/article/842421",
-     "date": "2026-12-30T20:50:16+08:00",
-     "summary": "詐騙手法不斷更新，有連鎖超市業者攜手銀行和刑事局，簽署「反詐騙專案合作意向書」，將防詐延伸到電子支付和金融交易。業者指出，門市消費者有過半超過50歲，呼籲民眾看到非官方連結或網站切勿點擊。刑事局表示，如果簡訊內容請你加LINE，就一定是詐騙，呼籲民眾提高警覺。",
-     "source": "公視新聞",
-     "added_date": "2026-12-31T03:42:41.457647+08:00"
-    },
-    {
-     "id": "4b01fb996e6a",
-     "title": "北部、東半部跨年夜有雨 元旦冷氣團南下高山可望降雪",
-     "link": "https://news.pts.org.tw/article/842422",
-     "date": "2026-12-30T20:50:15+08:00",
-     "summary": "明（31）日就是跨年夜，氣象署提醒，明日晚間起，北部及東半部地區會轉為局部短暫雨，要迎接明（2026）年第一道曙光，可能在南部及中部比較有機會。元旦起，大陸冷氣團南下，各地天氣轉冷，3000公尺以上高山有零星降雪機會；而就在這兩天，西半部地區要先留意，會有起霧、能見度不足的情形。",
-     "source": "公視新聞",
-     "added_date": "2026-12-31T03:42:41.457646+08:00"
-    },
-    {
-     "id": "32a8834ed29e",
-     "title": "MyData遭駭民眾個資外洩 內政部：免費換身分證、戶口簿",
-     "link": "https://news.pts.org.tw/article/842420",
-     "date": "2026-12-30T20:50:06+08:00",
-     "summary": "數位發展部MyData平台爆發重大資安事件後，今（30）日開放查詢系統，讓民眾確認個資是否受到影響。不過這回在事發13天後才對外公布，引發朝野黨團同聲批評，要求究責與賠償。數發部解釋，因為平台不留存個資，跨部會比對耗時，全案已經移請調查局偵辦調查。內政部也宣布，受害民眾可申請變更身分證字號，並且免費換發身分證及戶口名簿。",
-     "source": "公視新聞",
-     "added_date": "2026-12-31T03:42:41.457648+08:00"
-    },
-    {
-     "id": "6962530bba00",
-     "title": "川普稱對古巴獨裁政權耐心有限 召開美洲之盾會議重申動武理由",
-     "link": "https://news.pts.org.tw/article/842418",
-     "date": "2026-12-30T20:35:22+08:00",
-     "summary": "川普下令攻擊古巴後，29日在海湖莊園接待10多個拉美與加勒比海國家代表，舉行美國主導的西半球國家聯盟「美洲之盾」會議。川普與國務卿盧比歐等人持續捍衛出兵之舉，也警告美國對古巴獨裁政權的耐心有限。不過外界對出兵合法性多有質疑，民主黨也將在明年接掌參眾兩院後牽制白宮出兵。",
-     "source": "公視新聞",
-     "added_date": "2026-12-31T03:42:41.457651+08:00"
-    },
-    {
-     "id": "44dcdbf40ca3",
-     "title": "全國8席區域立委1/4登記補選 綠提名7位選將、白派2人出戰",
-     "link": "https://news.pts.org.tw/article/842419",
-     "date": "2026-12-30T20:34:44+08:00",
-     "summary": "全國8席區域立委補選，將在下週1月4日開始受理登記。民進黨中執會今（30）日提名包括台中、彰化、雲林、嘉義縣市與台南、高雄等7名人選，身兼黨主席的總統賴清德表示，補選就像是季後賽，爭取勝利是唯一目標；民眾黨今日也正式徵召參選台中與彰化的兩位選將。而外界關注「藍白合」是否延續到這次補選？民眾黨主席黃國昌回應，目前沒有接到國民黨中央任何訊息。",
-     "source": "公視新聞",
-     "added_date": "2026-12-31T03:42:41.457649+08:00"
-    },
-    {
-     "id": "5ad2c358dae9",
-     "title": "美公布《2026中國軍力報告》 示警中對台動武方針未變",
-     "link": "https://news.pts.org.tw/article/842352",
-     "date": "2026-12-30T20:24:32+08:00",
-     "summary": "中共持續對台海施加壓力，而美國國防部最新送交國會的「2026年中國軍力報告」中，也提及台灣88次，示警中共沒有改變可能「對台動武」的方針，且共軍持續提升跨海犯台的海空聯合作戰能力。不過跟去（2025）年相比，今（2026）年報告未沿用「共軍2027年底前具備攻台並取勝的能力」的判斷。",
-     "source": "公視新聞",
-     "added_date": "2026-12-31T03:42:41.457668+08:00"
-    },
-    {
-     "id": "29f8ff661fce",
-     "title": "高鐵春節實施指定車次自由座 時間限初四初五「採配量預購」",
-     "link": "https://news.pts.org.tw/article/842379",
-     "date": "2026-12-30T20:23:52+08:00",
-     "summary": "台灣高鐵首批N700ST列車預計明（2027）年7月投入營運，高鐵宣布明年3月中會開始實施通車20年來最大規模時刻表改點，改點後會有5次增班，第2次增班起也將首度開行「雲嘉直達車」。至於2027年春節疏運，預估超尖峰時段將落在大年初四以及大年初五，將首度實施超尖峰指定車次自由座，會採配量方式來開放預購。",
-     "source": "公視新聞",
-     "added_date": "2026-12-31T03:42:41.457667+08:00"
     }
    ]
   },
@@ -566,9 +565,288 @@
    "name": "科技與海外市場",
    "source": "TechNews 科技新報",
    "url": "https://cdn.technews.tw/feed/",
-   "updated_at": "2027-01-01T03:11:57.770128+08:00",
+   "updated_at": "2027-01-01T15:45:13.073663+08:00",
    "ok": true,
    "items": [
+    {
+     "id": "c267217657f6",
+     "title": "特斯拉無方向盤 Cybercab 交車實測：限速 80 公里、禁上高速公路且大雨低溫停駛",
+     "link": "https://ccc.technews.tw/2027/01/01/tesla-cybercab-youtuber-hands-on-test/",
+     "date": "2027-01-01T15:30:35+08:00",
+     "summary": "特斯拉（Tesla）無方向盤電動車 Cybercab 開始少量交付私人車主，全球第三輛已交給頻道名稱為 MKB [&#8230;]",
+     "source": "TechNews 科技新報",
+     "added_date": "2027-01-01T15:45:13.073613+08:00"
+    },
+    {
+     "id": "98a4614c78a7",
+     "title": "長毛象復活、太空旅館、載人登火星：這些喊出 2026 年達成的科技承諾全數跳票",
+     "link": "https://technews.tw/2027/01/01/space-hotels-and-wooly-mammoths-these-wild-2026-predictions-were-way-off/",
+     "date": "2027-01-01T15:15:30+08:00",
+     "summary": "2026 年剛過去，《商業內幕》（Business Insider）回顧多項曾以這年為期限、最後未兌現的科技承 [&#8230;]",
+     "source": "TechNews 科技新報",
+     "added_date": "2027-01-01T15:45:13.073617+08:00"
+    },
+    {
+     "id": "72c36d1f9678",
+     "title": "失眠不是月光太亮，最新研究：月球引力悄悄左右入睡時間",
+     "link": "https://technews.tw/2027/01/01/lunar-gravity-controls-bedtime/",
+     "date": "2027-01-01T15:00:45+08:00",
+     "summary": "每逢滿月就翻來覆去睡不著？過去科學界普遍認為是「月光」干擾生理時鐘，但華盛頓大學最新發表於《美國國家科學院院刊 [&#8230;]",
+     "source": "TechNews 科技新報",
+     "added_date": "2027-01-01T15:45:13.073618+08:00"
+    },
+    {
+     "id": "4c1b9684a246",
+     "title": "比特幣抗量子升級兩派方案漸趨一致，幣價重返 5 萬美元",
+     "link": "https://finance.technews.tw/2027/01/01/bitcoin-climbs-above-50000-as-developers-move-closer-to-agreeing-on-a-quantum-security-fix/",
+     "date": "2027-01-01T14:35:39+08:00",
+     "summary": "比特幣後量子升級提案 Waystone 放棄強制加入更強簽章的規定，與競爭方案 Hashstone 的主要分歧 [&#8230;]",
+     "source": "TechNews 科技新報",
+     "added_date": "2027-01-01T15:45:13.073619+08:00"
+    },
+    {
+     "id": "be2f69da0b6b",
+     "title": "癌症免疫療法新突破，科學家揪出隱藏基因配對可望雙重打擊腫瘤",
+     "link": "https://technews.tw/2027/01/01/cancer-immunotherapy-breakthrough/",
+     "date": "2027-01-01T14:30:50+08:00",
+     "summary": "對抗癌症的免疫療法能協助人體免疫系統攻擊癌細胞，但部分腫瘤對此療法仍具抗藥性。為了找出原因，科學家過去常採取「 [&#8230;]",
+     "source": "TechNews 科技新報",
+     "added_date": "2027-01-01T15:45:13.073620+08:00"
+    },
+    {
+     "id": "376897d442a7",
+     "title": "特斯拉公開 Optimus 3 影片，踢球搬沙發稱全程自主、尚無外部驗證",
+     "link": "https://technews.tw/2027/01/01/tesla-finally-shows-optimus-gen-3-soccer-sofas-and-sorting-groceries/",
+     "date": "2027-01-01T14:25:20+08:00",
+     "summary": "特斯拉 2026 年 12 月 31 日發表第三代人形機器人 Optimus 影片，展示踢足球、合力搬沙發與整 [&#8230;]",
+     "source": "TechNews 科技新報",
+     "added_date": "2027-01-01T15:45:13.073621+08:00"
+    },
+    {
+     "id": "f198ca4489cf",
+     "title": "川普簽署法案禁售中國汽車至 2042 年，五大關鍵重點一次看",
+     "link": "https://finance.technews.tw/2027/01/01/trump-bans-chinese-cars-2042-key-takeaways/",
+     "date": "2027-01-01T14:10:19+08:00",
+     "summary": "美國白宮發言人表示，總統川普 2026 年 12 月 30 日簽署《聯網車安全法案》（Connected Ve [&#8230;]",
+     "source": "TechNews 科技新報",
+     "added_date": "2027-01-01T15:45:13.073622+08:00"
+    },
+    {
+     "id": "8888a9a03181",
+     "title": "Zettabyte 推出用於 LLM 訓練與推論的自助式 AI 雲端服務",
+     "link": "https://technews.tw/2027/01/01/zettabyte-self-service-ai-cloud-llm-training-inference/",
+     "date": "2027-01-01T14:00:58+08:00",
+     "summary": "AI 運算公司 Zettabyte 2026 年 12 月 28 日宣布，其 zSUITE 產品組合中的「GP [&#8230;]",
+     "source": "TechNews 科技新報",
+     "added_date": "2027-01-01T15:45:13.073623+08:00"
+    },
+    {
+     "id": "b1ac4b248457",
+     "title": "AI 眼鏡的那顆小燈，讓隱私權亮起了紅色警示？",
+     "link": "https://infosecu.technews.tw/2027/01/01/ai-glasses-small-light-privacy-red-flag/",
+     "date": "2027-01-01T14:00:07+08:00",
+     "summary": "在同人場和 Cosplay 場次（如 FF 或 CWT），找 coser 拍照向來有個規矩：先開口問，對方同意 [&#8230;]",
+     "source": "TechNews 科技新報",
+     "added_date": "2027-01-01T15:45:13.073624+08:00"
+    },
+    {
+     "id": "82f1c39771be",
+     "title": "台積電傳調漲先進製程價格，手機晶片廠壓力恐加劇",
+     "link": "https://finance.technews.tw/2027/01/01/tsmc-raising-advanced-process-prices-mobile-chip-pressure/",
+     "date": "2027-01-01T13:25:48+08:00",
+     "summary": "晶圓代工龍頭廠台積電傳出今年第一季先進製程價格將調漲 5%~10%，半導體產業專家表示，手機晶片廠面臨利潤壓縮 [&#8230;]",
+     "source": "TechNews 科技新報",
+     "added_date": "2027-01-01T15:45:13.073625+08:00"
+    },
+    {
+     "id": "5727dccae1c0",
+     "title": "每天滑手機 4 小時以上，背痛、關節痛與頭痛風險增加",
+     "link": "https://technews.tw/2027/01/01/smartphone-use-and-risk-of-musculoskeletal-pain-and-headache/",
+     "date": "2027-01-01T13:00:17+08:00",
+     "summary": "智慧手機已經是現代人生活不可或缺的工具，從看新聞、回訊息到購物、追劇，許多人每天使用手機動輒數小時。但長時間使 [&#8230;]",
+     "source": "TechNews 科技新報",
+     "added_date": "2027-01-01T15:45:13.073626+08:00"
+    },
+    {
+     "id": "e6d9b4e702f8",
+     "title": "傳賣家提議燒毀韓國資料中心掩護輝達伺服器走私中國，轉手加價 50%",
+     "link": "https://technews.tw/2027/01/01/nvidia-server-smuggling-and-export-controls/",
+     "date": "2027-01-01T11:55:27+08:00",
+     "summary": "外媒引述兩名晶片走私者說法指出，有賣家提議先把輝達伺服器搬出韓國資料中心，再縱火讓設備「帳面上」燒毀，以便運入 [&#8230;]",
+     "source": "TechNews 科技新報",
+     "added_date": "2027-01-01T15:45:13.073627+08:00"
+    },
+    {
+     "id": "2cd43769bf83",
+     "title": "FCC 核准 Starcloud 8.8 萬顆衛星星系，打造太陽能軌道資料中心",
+     "link": "https://technews.tw/2027/01/01/fcc-approves-starclouds-88000-satellite-constellation-for-orbital-data-centers/",
+     "date": "2027-01-01T11:35:12+08:00",
+     "summary": "美國聯邦通訊委員會（FCC）核准 Starcloud 的申請，允許營運 8.8 萬顆衛星組成的軌道資料中心，衛 [&#8230;]",
+     "source": "TechNews 科技新報",
+     "added_date": "2027-01-01T15:45:13.073628+08:00"
+    },
+    {
+     "id": "8b0871cec745",
+     "title": "量子訊號改在中途放大，澳洲團隊突破直接傳輸極限",
+     "link": "https://technews.tw/2027/01/01/a-simple-trick-could-overcome-one-of-the-biggest-barriers-to-the-quantum-internet/",
+     "date": "2027-01-01T11:30:04+08:00",
+     "summary": "量子網路要走向長距離，最棘手的難題是訊號在途中流失。澳洲格里菲斯大學（Griffith University） [&#8230;]",
+     "source": "TechNews 科技新報",
+     "added_date": "2027-01-01T15:45:13.073629+08:00"
+    },
+    {
+     "id": "0f281eab4027",
+     "title": "Google、Meta、TikTok 聲請暫停加州青少年社群新法遭駁，2027 年如期上路",
+     "link": "https://infosecu.technews.tw/2027/01/01/judge-rejects-move-by-google-meta-and-tiktok-to-block-california-restrictions/",
+     "date": "2027-01-01T11:20:48+08:00",
+     "summary": "美國聯邦法官駁回三家平台暫停執行加州 AB 1709 的聲請。新法禁止對未滿 16 歲用戶提供個人化推薦與自動 [&#8230;]",
+     "source": "TechNews 科技新報",
+     "added_date": "2027-01-01T15:45:13.073629+08:00"
+    },
+    {
+     "id": "35a8bed46825",
+     "title": "個資外洩頻傳，金管會：聯徵擬增註記民眾可要求金融機構加強查核",
+     "link": "https://infosecu.technews.tw/2027/01/01/frequent-data-leaks-fsc-jcic-flagging-financial-verification/",
+     "date": "2027-01-01T11:05:47+08:00",
+     "summary": "個人化資料自主運用（MyData）系統日前發生資安事件，金管會表示，因應 MyData 事件，請聯徵中心研議新 [&#8230;]",
+     "source": "TechNews 科技新報",
+     "added_date": "2027-01-01T15:45:13.073630+08:00"
+    },
+    {
+     "id": "71e66a6b9d3c",
+     "title": "AI 網攻席捲美國 17 州，企業如何守住下一道資安防線？",
+     "link": "https://infosecu.technews.tw/2027/01/01/ai-cyberattacks-hit-17-us-states-as-businesses-face-security-challenges/",
+     "date": "2027-01-01T11:00:30+08:00",
+     "summary": "2026 年 12 月，一場罕見且具高度協同性的網路攻擊風暴席捲美國多州政府系統。自 12 月初以來，包含馬里 [&#8230;]",
+     "source": "TechNews 科技新報",
+     "added_date": "2027-01-01T15:45:13.073631+08:00"
+    },
+    {
+     "id": "20efc70ffd34",
+     "title": "川普簽署 NASA 授權法案，擴大美台太空與先進製造合作",
+     "link": "https://technews.tw/2027/01/01/nasa-authorization-act-of-2026/",
+     "date": "2027-01-01T10:55:09+08:00",
+     "summary": "白宮 2026 年 12 月 31 日宣布，總統川普 30 日已簽署《美國國家航空暨太空總署（NASA）授權法 [&#8230;]",
+     "source": "TechNews 科技新報",
+     "added_date": "2027-01-01T15:45:13.073632+08:00"
+    },
+    {
+     "id": "a5e55cfd68c9",
+     "title": "無邊框 iPhone 是障眼法？蘋果傳以光學折射隱藏黑邊",
+     "link": "https://technews.tw/2027/01/01/iphone-20-pro-cover-glass/",
+     "date": "2027-01-01T10:47:48+08:00",
+     "summary": "2027 年將迎來 iPhone 問世 20 週年，外界盛傳蘋果將推出近乎無邊框設計的 iPhone 20 P [&#8230;]",
+     "source": "TechNews 科技新報",
+     "added_date": "2027-01-01T15:45:13.073633+08:00"
+    },
+    {
+     "id": "6b67d0e9cad6",
+     "title": "法國身分證處理網站遭駭下線，駭客稱竊餘億筆資料",
+     "link": "https://infosecu.technews.tw/2027/01/01/french-id-website-hacked-data-breach-100-million/",
+     "date": "2027-01-01T10:45:57+08:00",
+     "summary": "法國內政部表示，負責處理身分證、護照及駕照的國家安全憑證局（ANTS）網站2026年最後一天遭駭，資料被竊，網 [&#8230;]",
+     "source": "TechNews 科技新報",
+     "added_date": "2027-01-01T15:45:13.073634+08:00"
+    },
+    {
+     "id": "52ddeb87849d",
+     "title": "美國「人口時鐘」新年 1 月倒著走，估每 154 秒減少一人",
+     "link": "https://finance.technews.tw/2027/01/01/usa-population-clock/",
+     "date": "2027-01-01T10:35:02+08:00",
+     "summary": "美國政府 2026 年 12 月 31 日公布最新推估，2027 年元旦全美人口約 3 億 4,247 萬人。 [&#8230;]",
+     "source": "TechNews 科技新報",
+     "added_date": "2027-01-01T15:45:13.073635+08:00"
+    },
+    {
+     "id": "a5cdb8a0b728",
+     "title": "哈伯首度觀測「磁虹吸」現象，系外行星逸散氫氣反常衝向母恆星",
+     "link": "https://technews.tw/2027/01/01/hubble-observes-magnetic-siphon-young-star-strips-planet-atmosphere/",
+     "date": "2027-01-01T10:30:52+08:00",
+     "summary": "行星若離恆星太近，大氣通常會被輻射與恆星風剝離、吹向太空。天文學家以美國國家航空暨太空總署（NASA）的哈伯太 [&#8230;]",
+     "source": "TechNews 科技新報",
+     "added_date": "2027-01-01T15:45:13.073635+08:00"
+    },
+    {
+     "id": "e94d53ec3f98",
+     "title": "川普對進口精煉銅課徵 15% 關稅，全球銅價飆漲供應恐更吃緊",
+     "link": "https://finance.technews.tw/2027/01/01/trump-15-percent-tariff-imported-refined-copper-global-prices-surge/",
+     "date": "2027-01-01T10:25:42+08:00",
+     "summary": "美國總統川普自今年 1 月 1 日起對進口精煉銅課徵 15% 關稅，此舉推升全球銅價大幅上漲，銅大量囤積在美國 [&#8230;]",
+     "source": "TechNews 科技新報",
+     "added_date": "2027-01-01T15:45:13.073636+08:00"
+    },
+    {
+     "id": "eedac255562d",
+     "title": "美股 2026 年漲幅不如歐股，AI 熱潮與地緣風險成市場焦點",
+     "link": "https://finance.technews.tw/2027/01/01/us-stocks-underperform-europe-2026-ai-geopolitical-risks/",
+     "date": "2027-01-01T10:15:40+08:00",
+     "summary": "美歐股市 2026 年最後交易日表現分歧。受到人工智慧（AI）投資疑慮、貨幣緊縮政策及中東地緣政治風險升高等拖 [&#8230;]",
+     "source": "TechNews 科技新報",
+     "added_date": "2027-01-01T15:45:13.073637+08:00"
+    },
+    {
+     "id": "0de1ebe623f5",
+     "title": "英特爾背景程式忙什麼？一天寫入 SSD 達 11.5GB",
+     "link": "https://technews.tw/2027/01/01/intel-cip/",
+     "date": "2027-01-01T10:00:54+08:00",
+     "summary": "繼 AMD、Nvidia 旗下軟體陸續傳出固態硬碟（SSD）異常寫入問題後，英特爾（Intel）旗下資料蒐集軟 [&#8230;]",
+     "source": "TechNews 科技新報",
+     "added_date": "2027-01-01T15:45:13.073638+08:00"
+    },
+    {
+     "id": "d968298e99bd",
+     "title": "AI 會瓦解 NVIDIA 的 CUDA 護城河嗎？",
+     "link": "https://technews.tw/2027/01/01/ai-destroy-nvidia-cuda-moat/",
+     "date": "2027-01-01T10:00:20+08:00",
+     "summary": "過去幾年，NVIDIA 憑藉強大的 GPU 運算效能與 CUDA 軟體生態系，成為 AI 浪潮的最大贏家。然而 [&#8230;]",
+     "source": "TechNews 科技新報",
+     "added_date": "2027-01-01T15:45:13.073639+08:00"
+    },
+    {
+     "id": "204cb81d9a6c",
+     "title": "AI 影像愈來愈強為何還是有「假感」？關鍵在缺乏物理經驗",
+     "link": "https://technews.tw/2027/01/01/why-ai-images-look-fake/",
+     "date": "2027-01-01T09:30:39+08:00",
+     "summary": "隨著聖誕節廣告被大量指為「AI 垃圾內容」（AI slop），相關議題再度受到關注。根據 Bloomberg、 [&#8230;]",
+     "source": "TechNews 科技新報",
+     "added_date": "2027-01-01T15:45:13.073641+08:00"
+    },
+    {
+     "id": "28da33effcd9",
+     "title": "239 款舊筆電不用丟了，華碩兩度改口調整資安漏洞處理建議",
+     "link": "https://infosecu.technews.tw/2027/01/01/asus-asgcoinstaller/",
+     "date": "2027-01-01T09:14:38+08:00",
+     "summary": "華碩日前因舊版觸控板驅動程式存在資安漏洞，建議消費者停止使用多達 239 款舊款筆電，引發外界關注。不過華碩已 [&#8230;]",
+     "source": "TechNews 科技新報",
+     "added_date": "2027-01-01T15:45:13.073641+08:00"
+    },
+    {
+     "id": "ea171c7a3e59",
+     "title": "華強北記憶體報價跳水，南亞科、華邦電、威剛等後市承壓",
+     "link": "https://finance.technews.tw/2027/01/01/huaqiangbei-memory-prices-plunge-nanya-winbond-adata-pressure/",
+     "date": "2027-01-01T09:00:11+08:00",
+     "summary": "全球電子零組件交易重鎮深圳華強北記憶體模組報價大跳水，金士頓 16GB DDR4 模組兩週內跌近三成，1TB [&#8230;]",
+     "source": "TechNews 科技新報",
+     "added_date": "2027-01-01T15:45:13.073642+08:00"
+    },
+    {
+     "id": "83b1962e89d4",
+     "title": "腹部脂肪較多與肺癌風險較高有關聯，BMI 卻看不出差異",
+     "link": "https://technews.tw/2027/01/01/hidden-belly-fat-may-weaken-the-lungs-natural-defenses-against-cancer/",
+     "date": "2027-01-01T08:30:36+08:00",
+     "summary": "美國研究團隊比較 1,170 名肺癌高風險者，發現肺癌患者的腹部脂肪面積較大，BMI 卻與未罹癌者相近；小鼠實 [&#8230;]",
+     "source": "TechNews 科技新報",
+     "added_date": "2027-01-01T15:45:13.073643+08:00"
+    },
+    {
+     "id": "ae3218e1ee79",
+     "title": "全球 31 家設備商恐失血 284 億美元！美新法逼歐日 150 天內站隊，堵死中國先進封裝與記憶體生路",
+     "link": "https://technews.tw/2027/01/01/accton-technology-among-victims-of-us-chip-export-controls/",
+     "date": "2027-01-01T08:00:11+08:00",
+     "summary": "「我不會簽署《出口管制現代化法案》，因為它沒必要，而且會對我們與中國的關係造成嚴重傷害。」美國時間 2026 [&#8230;]",
+     "source": "TechNews 科技新報",
+     "added_date": "2027-01-01T15:45:13.073644+08:00"
+    },
     {
      "id": "6417610cf72f",
      "title": "新理論模型指早期宇宙重力塌縮曾短暫形成「天然時光機」，最終穩定為宇宙弦",
@@ -829,285 +1107,6 @@
      "summary": "在示警 AI 技術可能威脅現有加密機制近一個月後，美國政府終於公布具體面臨風險的加密演算法，並呼籲企業加速導入 [&#8230;]",
      "source": "TechNews 科技新報",
      "added_date": "2026-12-31T15:31:56.203867+08:00"
-    },
-    {
-     "id": "c18d3bfc35d0",
-     "title": "馬斯克喊 SST 是未來，台達電、光寶科搶攻 AI 電力商機",
-     "link": "https://technews.tw/2026/12/31/musk-sst-future-delta-liteon-ai-power/",
-     "date": "2026-12-31T13:31:39+08:00",
-     "summary": "特斯拉執行長馬斯克 30 日於社群平台 X 表示，「固態變壓器是未來」。目前包括伊頓、GEV、台灣的台達電、光 [&#8230;]",
-     "source": "TechNews 科技新報",
-     "added_date": "2026-12-31T15:31:56.203869+08:00"
-    },
-    {
-     "id": "cfd9879d5055",
-     "title": "11 月製造業景氣燈號續亮黃紅燈，台經院示警業者面臨三挑戰",
-     "link": "https://finance.technews.tw/2026/12/31/november-manufacturing-climate-indicator-remains-yellow-red/",
-     "date": "2026-12-31T13:30:48+08:00",
-     "summary": "台經院今天公布 11 月製造業景氣燈號續亮黃紅燈，但市場對於人工智慧（AI）投資回報、美國科技監管趨嚴的疑慮未 [&#8230;]",
-     "source": "TechNews 科技新報",
-     "added_date": "2026-12-31T15:31:56.203870+08:00"
-    },
-    {
-     "id": "32055a7e6e3e",
-     "title": "AI 狂熱退燒及升息陰影籠罩，全球股市震盪迎接 2027 年",
-     "link": "https://finance.technews.tw/2026/12/31/ai-enthusiasm-fading-rate-hike-shadows-global-stock-market-volatility-2027/",
-     "date": "2026-12-31T12:40:22+08:00",
-     "summary": "2026 年全球金融市場在人工智慧（AI）熱潮、地緣政治危機及通膨壓力下歷經劇烈震盪，今天年終交易日到來，亞股 [&#8230;]",
-     "source": "TechNews 科技新報",
-     "added_date": "2026-12-31T15:31:56.203871+08:00"
-    },
-    {
-     "id": "a5f0a5c2dd84",
-     "title": "川普簽署法案 禁止預測市場押注戰爭、死亡",
-     "link": "https://finance.technews.tw/2026/12/31/trump-signs-law-banning-prediction-market-bets-on-war-and-death/",
-     "date": "2026-12-31T12:30:03+08:00",
-     "summary": "美國預測市場近年蓬勃發展，但涉及戰爭、死亡等事件的押注引發道德及國家安全疑慮。美國總統川普已簽署法案，禁止受聯 [&#8230;]",
-     "source": "TechNews 科技新報",
-     "added_date": "2026-12-31T15:31:56.203872+08:00"
-    },
-    {
-     "id": "a887ebd6f536",
-     "title": "美超微晶片走私案爆內幕，訴狀指輝達員工遭收買",
-     "link": "https://technews.tw/2026/12/31/smugglers-paid-off-nvidia-inspector-in-scheme-to-allow-2-5-billion-worth-of-chips-to-reach-china-lawsuit-claims/",
-     "date": "2026-12-31T12:20:52+08:00",
-     "summary": "一項針對涉嫌走私價值 25 億美元科技產品的訴訟指出，輝達（Nvidia）一名負責查核亞太地區資料中心的員工遭 [&#8230;]",
-     "source": "TechNews 科技新報",
-     "added_date": "2026-12-31T15:31:56.203873+08:00"
-    },
-    {
-     "id": "a06a6d93e99a",
-     "title": "AI 擠壓就業市場，英國智庫：2027 將是「機器之年」",
-     "link": "https://technews.tw/2026/12/31/ai-squeezes-job-market-uk-think-tank-2027-will-be-the-year-of-the-machine/",
-     "date": "2026-12-31T12:11:18+08:00",
-     "summary": "AI 加速取代人類工作，生活成本卻持續攀升，即使經濟保持成長，民眾生活也未必有所改善。英國智庫最新發布 202 [&#8230;]",
-     "source": "TechNews 科技新報",
-     "added_date": "2026-12-31T15:31:56.203874+08:00"
-    },
-    {
-     "id": "b0b4c72e830a",
-     "title": "加密升級助攻？比特幣急拉 逾 3 千萬美元空單爆倉",
-     "link": "https://finance.technews.tw/2026/12/31/encryption-upgrade-boost-bitcoin-surges-short-positions-liquidated/",
-     "date": "2026-12-31T12:10:50+08:00",
-     "summary": "比特幣週三（30 日）在美股收低後突然急拉，突破 5 萬美元整數大關，期間約 3,230 萬美元空頭部位遭強制 [&#8230;]",
-     "source": "TechNews 科技新報",
-     "added_date": "2026-12-31T15:31:56.203876+08:00"
-    },
-    {
-     "id": "ed2699739c26",
-     "title": "AI 熱潮燒向太空 全球太空產業籌資額達去年 8 倍",
-     "link": "https://technews.tw/2026/12/31/investors-eye-space-as-extension-of-ai-infrastructure-bets%e2%80%8b/",
-     "date": "2026-12-31T12:00:48+08:00",
-     "summary": "人工智慧（AI）算力需求激增，美國各地反對興建資料中心的聲浪卻日益高漲，投資人開始將目光轉向太空。今年前 11 [&#8230;]",
-     "source": "TechNews 科技新報",
-     "added_date": "2026-12-31T15:31:56.203877+08:00"
-    },
-    {
-     "id": "55d65882e120",
-     "title": "傳三星行動 DRAM 漲價 30% 獲蘋果點頭，2027 年 iPhone、Mac 恐再掀漲勢",
-     "link": "https://technews.tw/2026/12/31/apple-accepts-samsung-dram-price-hike-ai-costs/",
-     "date": "2026-12-31T11:50:03+08:00",
-     "summary": "蘋果（Apple）的記憶體採購成本恐再度攀升。《首爾經濟日報》引述市調機構 SigmaIntell 報導，由於 [&#8230;]",
-     "source": "TechNews 科技新報",
-     "added_date": "2026-12-31T15:31:56.203878+08:00"
-    },
-    {
-     "id": "21e8f25081ad",
-     "title": "記憶體飆漲 100 美元以下平價手機瀕臨絕跡",
-     "link": "https://technews.tw/2026/12/31/the-cheap-smartphone-is-dead/",
-     "date": "2026-12-31T11:45:53+08:00",
-     "summary": "人工智慧（AI）熱潮推升記憶體價格，售價不到 100 美元的平價智慧型手機恐走入歷史。市調機構 IDC 預估， [&#8230;]",
-     "source": "TechNews 科技新報",
-     "added_date": "2026-12-31T15:31:56.203879+08:00"
-    },
-    {
-     "id": "06102f1d8b5d",
-     "title": "營運正常卻申報「重大資安事件」？Google Gemini 4 程式碼失竊，關鍵影響成謎",
-     "link": "https://infosecu.technews.tw/2026/12/31/google-confirms-gemini-4-code-theft/",
-     "date": "2026-12-31T11:40:04+08:00",
-     "summary": "Google 母公司 Alphabet 於 2026 年 12 月 29 日向美國證券交易委員會（SEC）申報 [&#8230;]",
-     "source": "TechNews 科技新報",
-     "added_date": "2026-12-31T15:31:56.203881+08:00"
-    },
-    {
-     "id": "a0c89a9ea68e",
-     "title": "華爾街知名分析師公布 2027 年五大科技股，亞馬遜取代輝達入列",
-     "link": "https://finance.technews.tw/2026/12/31/microsoft-palantir-apple-crowdstrike-and-amazon-are-dan-ives-top-tech-picks-for-2027/",
-     "date": "2026-12-31T11:30:06+08:00",
-     "summary": "華爾街知名科技股分析師艾夫斯（Dan Ives）公布 2027 年五檔首選科技股，分別為微軟（Microsof [&#8230;]",
-     "source": "TechNews 科技新報",
-     "added_date": "2026-12-31T15:31:56.203882+08:00"
-    },
-    {
-     "id": "b36bad15a9d5",
-     "title": "字節跳動推出世界模型 SeedWorld，主打精準操控 4D 場景與機器人模擬訓練",
-     "link": "https://technews.tw/2026/12/31/bytedance-releases-seedworld-world-model/",
-     "date": "2026-12-31T11:20:06+08:00",
-     "summary": "字節跳動（ByteDance）近日推出世界模型 SeedWorld，主打讓使用者能精確控制生成的虛擬場景。開發 [&#8230;]",
-     "source": "TechNews 科技新報",
-     "added_date": "2026-12-31T15:31:56.203884+08:00"
-    },
-    {
-     "id": "88bc47e90b7f",
-     "title": "三星 S28 Ultra 大升級 傳搭載兩顆 2 億畫素鏡頭",
-     "link": "https://technews.tw/2026/12/31/samsung-galaxy-s28-ultra-reportedly-to-feature-two-200mp-cameras/",
-     "date": "2026-12-31T11:10:58+08:00",
-     "summary": "面對中國手機品牌步步進逼，韓國科技大廠三星電子（Samsung Electronics）傳出有意大幅升級旗艦手 [&#8230;]",
-     "source": "TechNews 科技新報",
-     "added_date": "2026-12-31T15:31:56.203885+08:00"
-    },
-    {
-     "id": "96aceb0acdb6",
-     "title": "Epic 執行長：低品質 AI 遊戲難留住玩家，善用 AI 做出好遊戲的開發者將勝出",
-     "link": "https://technews.tw/2026/12/31/epic-ceo-doesnt-think-low-quality-vibe-coded-games-will-become-the-standard/",
-     "date": "2026-12-31T11:00:16+08:00",
-     "summary": "Epic Games 執行長蒂姆·斯維尼（Tim Sweeney）表示，AI 造成大量低品質遊戲雖然會塞滿商店 [&#8230;]",
-     "source": "TechNews 科技新報",
-     "added_date": "2026-12-31T15:31:56.203886+08:00"
-    },
-    {
-     "id": "9b637781c334",
-     "title": "既是金主又是賣家！輝達深度綁定「Neocloud」生態圈，分析師預警 2027 年恐爆併購潮",
-     "link": "https://technews.tw/2026/12/31/nvidia-funded-an-explosion-of-ai-companies-now-it-might-leave-them-hanging/",
-     "date": "2026-12-31T10:55:10+08:00",
-     "summary": "據 The Verge 於 2026 年 12 月 30 日引述 PitchBook 資料報導，輝達（Nvid [&#8230;]",
-     "source": "TechNews 科技新報",
-     "added_date": "2026-12-31T15:31:56.203887+08:00"
-    },
-    {
-     "id": "d4b7b51ae193",
-     "title": "iPhone、iPad 都有了，Mac 何時才會有 Face ID？外媒揭蘋果背後三大難題",
-     "link": "https://technews.tw/2026/12/31/why-mac-still-no-face-id/",
-     "date": "2026-12-31T10:50:22+08:00",
-     "summary": "蘋果（Apple）早已在 iPhone 與 iPad 上普及 Face ID 臉部辨識，但 Mac 卻始終缺席 [&#8230;]",
-     "source": "TechNews 科技新報",
-     "added_date": "2026-12-31T15:31:56.203888+08:00"
-    },
-    {
-     "id": "ae013f32c1f6",
-     "title": "記憶體漲價反噬 PC 市場，日本新品賣不動、中古電腦銷量增五成",
-     "link": "https://technews.tw/2026/12/31/japan-used-pc/",
-     "date": "2026-12-31T10:41:36+08:00",
-     "summary": "記憶體供應吃緊，PC 業者卻開始面臨庫存過剩的問題。隨著記憶體、SSD 等零組件價格持續攀升，PC 業者接連調 [&#8230;]",
-     "source": "TechNews 科技新報",
-     "added_date": "2026-12-31T15:31:56.203889+08:00"
-    },
-    {
-     "id": "6f1880e13093",
-     "title": "微軟開發者推廣人員撰文「我受夠軟體了」，稱工程技能如今大致無用",
-     "link": "https://technews.tw/2026/12/31/a-microsoft-developer-says-engineering-skills-are-largely-useless-now/",
-     "date": "2026-12-31T10:40:03+08:00",
-     "summary": "微軟首席開發者推廣人員 Burke Holland 在部落格發文，認為 AI 讓軟體開發變成提示詞，自己不再驚 [&#8230;]",
-     "source": "TechNews 科技新報",
-     "added_date": "2026-12-31T15:31:56.203891+08:00"
-    },
-    {
-     "id": "eda017bc19a4",
-     "title": "中國買家赴韓現金掃貨輝達管制 GPU，美方恐擴大列管韓企並強制追蹤晶片",
-     "link": "https://technews.tw/2026/12/31/south-korea-transshipping-nvidia-chips/",
-     "date": "2026-12-31T10:30:45+08:00",
-     "summary": "因美國出口管制而無法直接進口輝達（NVIDIA）高階 GPU 的中國買家，正轉往韓國尋求貨源。據韓媒引述業界人 [&#8230;]",
-     "source": "TechNews 科技新報",
-     "added_date": "2026-12-31T15:31:56.203892+08:00"
-    },
-    {
-     "id": "7479d774b0f9",
-     "title": "台灣晶片若斷供，美媒：美國 GDP 恐減 6.6%",
-     "link": "https://technews.tw/2026/12/31/how-a-possible-chinese-invasion-of-taiwan-could-rattle-global-markets/",
-     "date": "2026-12-31T10:25:31+08:00",
-     "summary": "美國研究機構援引數據指出，若中國入侵台灣導致晶片供應中斷，美國國內生產毛額（GDP）可能減少 6.6%，衝擊不 [&#8230;]",
-     "source": "TechNews 科技新報",
-     "added_date": "2026-12-31T15:31:56.203893+08:00"
-    },
-    {
-     "id": "8db3acf94f92",
-     "title": "法國蟬聯全球最悲觀國家，95% 民眾嘆今年不好過",
-     "link": "https://technews.tw/2026/12/31/france-is-most-pessimistic-country-in-the-world/",
-     "date": "2026-12-31T10:20:47+08:00",
-     "summary": "民調機構易普索（Ipsos）報告指出，受內亂、政治不確定性以及毀滅性的熱浪與野火影響，高達 95% 法國受訪者 [&#8230;]",
-     "source": "TechNews 科技新報",
-     "added_date": "2026-12-31T15:31:56.203894+08:00"
-    },
-    {
-     "id": "e1fbdfdde3d0",
-     "title": "機器人搶飯碗，韓國工會為勞工爭取共存權",
-     "link": "https://technews.tw/2026/12/31/robots-enter-factories-south-koreas-manufacturing-sector-seeks-a-path-for-human-machine-coexistence/",
-     "date": "2026-12-31T10:17:38+08:00",
-     "summary": "當 AI 與人型機器人逐步進入工廠，如何保障人類員工的工作權，已成為韓國製造業勞資談判的核心議題。現代汽車已與 [&#8230;]",
-     "source": "TechNews 科技新報",
-     "added_date": "2026-12-31T15:31:56.203895+08:00"
-    },
-    {
-     "id": "ca04b1f54fcb",
-     "title": "PS6 主機、掌機可能都有譜？AMD 驅動程式藏「ATLite」代號引熱議",
-     "link": "https://ccc.technews.tw/2026/12/31/ps6-development-may-be-further-along-than-expected-amd-driver-leak-suggests/",
-     "date": "2026-12-31T10:15:21+08:00",
-     "summary": "AnandTech 論壇使用者在 AMD 下一代 RDNA 5 的 Windows 驅動程式中發現「ATLit [&#8230;]",
-     "source": "TechNews 科技新報",
-     "added_date": "2026-12-31T15:31:56.203896+08:00"
-    },
-    {
-     "id": "5feb1efad9c4",
-     "title": "使用率過低，Google 將移除 Pixel 手機「相機教練」功能",
-     "link": "https://technews.tw/2026/12/30/google-is-killing-camera-coach-on-pixel-phones/",
-     "date": "2026-12-30T18:24:03+08:00",
-     "summary": "Google 通知特定 Pixel 手機用戶表示，目前適用於 Pixel 10、Pixel 11 系列手機上的 [&#8230;]",
-     "source": "TechNews 科技新報",
-     "added_date": "2026-12-31T03:42:42.378389+08:00"
-    },
-    {
-     "id": "5e5245659637",
-     "title": "MyData 資安事件，內政部：個資外洩民眾可變更身分證字號",
-     "link": "https://infosecu.technews.tw/2026/12/30/mydata-security-incident-moe-id-change-leak/",
-     "date": "2026-12-30T18:10:10+08:00",
-     "summary": "個人化資料自主運用（MyData）系統的 45 萬 8,986 戶戶籍資料可能遭到不當下載或讀取，內政部今天表 [&#8230;]",
-     "source": "TechNews 科技新報",
-     "added_date": "2026-12-31T03:42:42.378394+08:00"
-    },
-    {
-     "id": "dcb955ac7ca0",
-     "title": "金融時報揭露中國非法輝達晶片交易與科技業錯綜複雜關係",
-     "link": "https://technews.tw/2026/12/30/ft-exposes-illegal-nvidia-chip-trade-china-tech-industry/",
-     "date": "2026-12-30T18:00:04+08:00",
-     "summary": "中國一家公司去年遭英國金融時報揭露在中國販售輝達受管制晶片。金融時報今天報導，這家公司正運用相關資金與運算資源 [&#8230;]",
-     "source": "TechNews 科技新報",
-     "added_date": "2026-12-31T03:42:42.378396+08:00"
-    },
-    {
-     "id": "a87b044a1776",
-     "title": "成大團隊開發再生工程新技術，營建廢料轉化為超高性能混凝土",
-     "link": "https://technews.tw/2026/12/30/ultra-high-performance-concrete-uhpc/",
-     "date": "2026-12-30T17:59:00+08:00",
-     "summary": "混凝土是全球消耗量第二大物質，年用量約 140 億 m³，為減少廢棄物數量與砂石開採，業界會降級回收製成鋪路、 [&#8230;]",
-     "source": "TechNews 科技新報",
-     "added_date": "2026-12-31T03:42:42.378397+08:00"
-    },
-    {
-     "id": "66c15502c96d",
-     "title": "摩爾線程 MTT S180 疑似跑分流出，3DMark 光追測試僅略勝 RTX 4060 Ti",
-     "link": "https://technews.tw/2026/12/30/moore-threads-mtt-s180-disappoints-in-3dmark-speed-way-benchmark/",
-     "date": "2026-12-30T17:40:36+08:00",
-     "summary": "Bilibili 最近一支影片據稱展示摩爾線程新顯卡 MTT S180 執行 3DMark Speed Way [&#8230;]",
-     "source": "TechNews 科技新報",
-     "added_date": "2026-12-31T03:42:42.378398+08:00"
-    },
-    {
-     "id": "92558484a060",
-     "title": "蘋果改用自研數據機、Android 出貨承壓，高通手機晶片營收 2027 年恐降至 110 億美元",
-     "link": "https://finance.technews.tw/2026/12/30/qualcomm-mobile-chip-revenue-risk-apple-memory-hikes/",
-     "date": "2026-12-30T17:10:51+08:00",
-     "summary": "根據研究機構 SemiAnalysis 的最新預測報導，高通（Qualcomm）2026 年用於 Androi [&#8230;]",
-     "source": "TechNews 科技新報",
-     "added_date": "2026-12-31T03:42:42.378400+08:00"
-    },
-    {
-     "id": "ebefdaa37c0d",
-     "title": "台灣持續推動企業自主供電，表後儲能迎發展商機",
-     "link": "https://technews.tw/2026/12/30/taiwan-corporate-self-generation-behind-meter-energy-storage-opportunities/",
-     "date": "2026-12-30T17:03:39+08:00",
-     "summary": "經濟部能源署今（30）日公布 2026 年能源轉型成果，其中，今年首度推動產業儲能設置補助，鼓勵工業區、科學園 [&#8230;]",
-     "source": "TechNews 科技新報",
-     "added_date": "2026-12-31T03:42:42.378401+08:00"
     }
    ]
   },
@@ -1115,9 +1114,18 @@
    "name": "數位轉型",
    "source": "TechOrange 科技報橘",
    "url": "https://techorange.com/feed/",
-   "updated_at": "2027-01-01T03:11:58.325425+08:00",
+   "updated_at": "2027-01-01T15:45:14.140811+08:00",
    "ok": true,
    "items": [
+    {
+     "id": "f5ce4359e48b",
+     "title": "【2027 趨勢觀察報告】全球 AI 支出估達 4 兆美元，僅 37% 受訪者稱有助獲利：27 項關鍵趨勢一次看",
+     "link": "https://techorange.com/2027/01/01/techorange-2027-trends-report-highlight/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
+     "date": "2027-01-01T06:00:00+08:00",
+     "summary": "2027 年，AI 正從企業的工具，逐漸變成可以配置、管理與經營的勞動力。TechOrange 科技報橘發布的《2027 TechOrange 趨勢觀察報告》，以「AI Shift 2027」為主軸，從科技變革、五大領域（實體 AI、製造、金融、服務業、政府）到勞動力革命，整理出 27 項 2027 年關鍵趨勢，並為每個領域提出企業的下一步行動，全書參考 1…",
+     "source": "TechOrange 科技報橘",
+     "added_date": "2027-01-01T15:45:14.140793+08:00"
+    },
     {
      "id": "aad3b935a0a7",
      "title": "一場集結近 500 萬資源的台灣機器人挑戰賽：為何 NVIDIA、台灣硬體業者紛紛響應？",
@@ -1648,15 +1656,6 @@
      "summary": "Anthropic 共同創辦人 Sam McCandlish 美國時間 12/18 在官方部落格宣布，從下一代 Opus 模型起，Claude 將封鎖大型語言模型（LLM）預訓練的相關研究，範圍涵蓋預訓練資料、模型架構與最佳化器等 5 類工作，被擋下的工作可改由較早的 Claude 模型接手。Anthropic 同時說明，自 Fable 5.2 起已在訓練階…",
      "source": "TechOrange 科技報橘",
      "added_date": "2026-12-21T14:36:06.479813+08:00"
-    },
-    {
-     "id": "db50b7ac5c7e",
-     "title": "縮短機器人開發驗證週期，工研院以共用數位模型串聯台灣供應鏈",
-     "link": "https://techorange.com/2026/12/21/itri-openusd-ros2-robot-model/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
-     "date": "2026-12-21T10:52:43+08:00",
-     "summary": "「台灣不缺好零件，缺的是讓零件被快速組成系統的方法，」工研院機械與機電系統研究所智慧機械產業推動組組長錢睿宏日前在 TechOrange 科技報橘與台灣人工智慧學校共同主辦、中央研究院資訊科學研究所協辦的「2026 台灣機器人年會」中指出，過去開發機器人，往往得先分頭買齊機械手臂、夾爪、感測器等不同廠牌的零組件，一旦在實際驗證中發現規格不符，或控制介面無法串…",
-     "source": "TechOrange 科技報橘",
-     "added_date": "2026-12-21T14:36:06.479814+08:00"
     }
    ]
   },
@@ -1664,9 +1663,63 @@
    "name": "企劃與方法論",
    "source": "經理人 Managertoday",
    "url": "https://rss.bnextmedia.com.tw/feed/managertoday/",
-   "updated_at": "2026-12-31T15:31:58.702040+08:00",
-   "ok": false,
+   "updated_at": "2027-01-01T15:45:14.803615+08:00",
+   "ok": true,
    "items": [
+    {
+     "id": "1cb83ae89f81",
+     "title": "AI 時代該當專才還是通才？AWS 副總裁：我兩邊都不選，最看重這種人",
+     "link": "https://www.managertoday.com.tw/articles/view/73696",
+     "date": "2026-12-31T16:56:30+08:00",
+     "summary": "AI 時代該當專才還是通才？AWS 副總裁馬克．布魯克提醒，只守一個領域等於把職涯押在單一賭注，但什麼都會一點也不是他要的人。IBM 與 Bird 主管看法分歧，共通點都是看重「應用」。拿掉公司名重新介紹自己的工作，就知道專業能不能帶著走。",
+     "source": "經理人 Managertoday",
+     "added_date": "2027-01-01T15:45:14.803592+08:00"
+    },
+    {
+     "id": "ba50cc613162",
+     "title": "上班族必存的年度行事曆！2027 大事紀：連假、報稅、科技展與 6 大職場趨勢",
+     "link": "https://www.managertoday.com.tw/articles/view/73660",
+     "date": "2026-12-31T16:26:24+08:00",
+     "summary": "2027 大事紀一次看：9 個連假、春節連休 7 天、5 月報稅，以及 CES、COMPUTEX、法國總統大選、日全食、G20 等全球關鍵日期，加上 6 大職場趨勢。",
+     "source": "經理人 Managertoday",
+     "added_date": "2027-01-01T15:45:14.803596+08:00"
+    },
+    {
+     "id": "4049b6618ab1",
+     "title": "主管覺得是常識，Z 世代卻說沒人教過！「怎麼上班」為什麼成了職場最大誤會？",
+     "link": "https://www.managertoday.com.tw/articles/view/73686",
+     "date": "2026-12-31T16:24:30+08:00",
+     "summary": "英國特許管理學會調查，47% 主管認為年輕員工不懂職場分寸，61% 年輕人也坦言學校沒讓他們準備好上班。混合辦公讓新人少了在旁觀察的機會，主管又不好意思糾正。補上職場第一課，需要主管多說一句、新人多問一句。",
+     "source": "經理人 Managertoday",
+     "added_date": "2027-01-01T15:45:14.803599+08:00"
+    },
+    {
+     "id": "fe4870212e7a",
+     "title": "每年都說要少加班，為何隔年還是一樣忙？《隨他們去》作者：因為還不夠痛",
+     "link": "https://www.managertoday.com.tw/articles/view/73653",
+     "date": "2026-12-31T16:24:14+08:00",
+     "summary": "年年說要少加班，為什麼還是一樣忙？《隨他們去》作者羅賓斯也曾一再跳票，卻做到了多陪朋友。3 個做法加年度回顧 7 問，幫你把重要的事排進行事曆。",
+     "source": "經理人 Managertoday",
+     "added_date": "2027-01-01T15:45:14.803598+08:00"
+    },
+    {
+     "id": "efb8c4f25d74",
+     "title": "台灣人最愛用哪個社群？Threads 占比一年翻倍，近 7 成網友自認天天看到 AI 影片",
+     "link": "https://www.managertoday.com.tw/articles/view/73649",
+     "date": "2026-12-31T16:20:21+08:00",
+     "summary": "台灣人最常用的社群是哪個？2026 台灣網路報告顯示，Facebook 居冠、Threads 占比一年翻倍，近 7 成上網者自認每天看到 AI 生成的影片。",
+     "source": "經理人 Managertoday",
+     "added_date": "2027-01-01T15:45:14.803602+08:00"
+    },
+    {
+     "id": "0aa4913f937a",
+     "title": "愈怕衰就愈衰！史丹佛教授親授 3 招養出「好運體質」",
+     "link": "https://www.managertoday.com.tw/articles/view/73675",
+     "date": "2026-12-31T16:19:55+08:00",
+     "summary": "團隊運氣總是很差？史丹佛教授希莉格認為，想更幸運就要多試，很多人卻怕失敗而不試。本文整理組織如何讓員工安心做實驗，以及 3 個能用來帶團隊的好運做法。",
+     "source": "經理人 Managertoday",
+     "added_date": "2027-01-01T15:45:14.803601+08:00"
+    },
     {
      "id": "d1c51ab07605",
      "title": "大人都在買「反內耗小物」！網購 2026 三大電商熱銷榜單，電子雞、戰鬥陀螺都上榜",
@@ -1810,6 +1863,15 @@
      "summary": "離開企業後，時間就能任由自己支配？李其縵成為一人公司後發現，改變的不是時間的多寡，而是時間的支配權。與其急著用工作填滿空檔，不如先想清楚自己希望過什麼樣的生活，再思考什麼樣的事業模式能夠支持。",
      "source": "經理人 Managertoday",
      "added_date": "2026-12-31T15:31:58.702019+08:00"
+    },
+    {
+     "id": "5fd87d369b24",
+     "title": "勞保、勞退、國保年金 1 月入帳是這幾天！18 筆發放時間一次看",
+     "link": "https://www.managertoday.com.tw/articles/view/73692",
+     "date": "2026-12-29T17:26:58+08:00",
+     "summary": "勞保局 2027 年 1 月共有 18 筆給付與補助入帳，涵蓋勞保年金、國民年金、老農津貼與勞退月退休金，入帳日期、調高金額與發放對象一次看懂。",
+     "source": "經理人 Managertoday",
+     "added_date": "2027-01-01T15:45:14.803600+08:00"
     },
     {
      "id": "dc25c20ea1a6",
@@ -2143,174 +2205,56 @@
      "summary": "產假延長為 14 周、陪產假 14 天，施行日由行政院另定。本文整理新舊制對照表、產假給薪與提前復職規定、育兒假 60 日怎麼請、津貼 6+3 算法與公教新制。",
      "source": "經理人 Managertoday",
      "added_date": "2026-12-07T17:10:10.799498+08:00"
-    },
-    {
-     "id": "1c1da095c069",
-     "title": "00919 第四季配息 1.25 元、12 月換股 8 進 8 出！中信金剔除，最新成分股一次看",
-     "link": "https://www.managertoday.com.tw/articles/view/72877",
-     "date": "2026-12-17T11:43:28+08:00",
-     "summary": "群益 00919 第四季配息 1.25 元已除息，12 月 17 日起成分股 8 進 8 出，中信金、瑞昱剔除，文曄、技嘉納入；本文整理配息時程與換股後 40 檔名單。",
-     "source": "經理人 Managertoday",
-     "added_date": "2026-12-17T14:45:22.873665+08:00"
-    },
-    {
-     "id": "52e956197916",
-     "title": "一年推出逾 45 款新品，門店如何不被壓垮？爭鮮靠一套「減法學」，守住平價又持續成長",
-     "link": "https://www.managertoday.com.tw/articles/view/73598",
-     "date": "2026-12-16T14:43:14+08:00",
-     "summary": "30 元一盤迴轉壽司起家的爭鮮，面對成本上漲與日系連鎖夾擊，營收仍從 88 億元增至 109 億元。營運長陳思芳不撕掉平價標籤，而是延伸高單價品項，每年推出逾 45 款新品，並用「有加就有減」的減法學減輕第一線負擔。爭鮮也切入熱食市場，降低天氣對業績的衝擊。",
-     "source": "經理人 Managertoday",
-     "added_date": "2026-12-18T13:59:47.628419+08:00"
-    },
-    {
-     "id": "6da4211256f4",
-     "title": "「當時全公司都反對」工信工程如何把 7 度流標的淡江大橋變成代表作？",
-     "link": "https://www.managertoday.com.tw/articles/view/73597",
-     "date": "2026-12-16T14:22:42+08:00",
-     "summary": "淡江大橋被 CNN 列為形塑世界的建築之一，當初卻歷經 7 次流標，承建的工信工程內部也一片反對。總經理丁承之把沒有先例的工法拆解成團隊做得到的模組，主塔每層工期從 70 多天縮短到 14 天。這座橋獲利有限，卻打開品牌能見度，2025 年工信營收年增 27.3%，達 90.38 億元，毛利成長 97.38%。",
-     "source": "經理人 Managertoday",
-     "added_date": "2026-12-17T14:45:22.873666+08:00"
-    },
-    {
-     "id": "67d4066f6c32",
-     "title": "考績剛打完，好人才卻想走？留才關鍵在年初不在年終，用「12345」心法聚焦目標",
-     "link": "https://www.managertoday.com.tw/columns/view/73555",
-     "date": "2026-12-09T17:48:12+08:00",
-     "summary": "為什麼年底績效考核結束，表現好的員工卻選擇跳槽？很多時候是平常沒講清楚、打考績又僵化，讓部屬覺得努力沒被看見。到底面談該怎麼談，才能抓出重點？",
-     "source": "經理人 Managertoday",
-     "added_date": "2026-12-09T20:07:55.093341+08:00"
-    },
-    {
-     "id": "d951bd7c74bd",
-     "title": "00981A 配息縮水？預估配 0.47元！除息日、最後買進日、前十大持股一次看",
-     "link": "https://www.managertoday.com.tw/articles/view/72175",
-     "date": "2026-12-09T17:33:34+08:00",
-     "summary": "00981A（主動統一台股增長）成立僅一年即繳出 204.29% 的超狂績效，遠超大盤 92%。本文詳解 00981A 經理人陳釧瑤的選股邏輯，聚焦台股前 300 大創新成長股，包含台積電、台光電等核心持股。",
-     "source": "經理人 Managertoday",
-     "added_date": "2026-12-09T20:07:55.093343+08:00"
-    },
-    {
-     "id": "918c661f7f21",
-     "title": "高薪未必得爆肝！這 5 家科技公司時薪破 400 元，還比台積電準時下班",
-     "link": "https://www.managertoday.com.tw/columns/view/73329",
-     "date": "2026-12-09T16:53:47+08:00",
-     "summary": "一天9小時以內、推估時薪最高的科技公司：奇景光電522元、台灣惠普509元、台灣應用材料505元。台灣惠普跟台積電年薪只差1.3萬，但一天少做3.1小時，一年少做820小時。",
-     "source": "經理人 Managertoday",
-     "added_date": "2026-12-09T20:07:55.093340+08:00"
-    },
-    {
-     "id": "64d6f0f9c2d2",
-     "title": "矽谷創辦人光環褪色？彭博專欄：黃仁勳或可借鏡微軟、Google 轉任產品顧問",
-     "link": "https://www.managertoday.com.tw/articles/view/73557",
-     "date": "2026-12-09T16:47:56+08:00",
-     "summary": "面對國會拷問、SEC 調查與接班質疑，彭博專欄建議輝達讓黃仁勳卸下 CEO 轉任顧問，保留其產品推廣強項並拆解集中權力，同時呼籲 AI 產業降低對單一算力的依賴。",
-     "source": "經理人 Managertoday",
-     "added_date": "2026-12-09T20:07:55.093335+08:00"
     }
-   ],
-   "error": "解析後 0 則"
+   ]
   }
  },
  "veg": {
-  "updated_at": "2027-01-01T03:13:57.439621+08:00",
-  "latest_date": "115.12.31",
+  "updated_at": "2027-01-01T15:46:30.640324+08:00",
+  "latest_date": "116.01.01",
   "market_label": "台北一、台北二",
   "source": "農業部 農產品批發市場交易行情",
   "source_url": "https://data.moa.gov.tw/",
   "items": [
    {
-    "crop": "莧菜-紅莧菜",
+    "crop": "油菜-油菜花",
     "market": "台北一",
-    "date": "115.12.31",
-    "avg": 90.0,
+    "date": "116.01.01",
+    "avg": 41.0,
     "prev_date": "115.12.30",
-    "prev_avg": 26.8,
-    "change_pct": 235.8,
-    "qty": 75.0,
-    "upper": 20.0,
-    "lower": 20.0,
+    "prev_avg": 8.6,
+    "change_pct": 376.7,
+    "qty": 80.0,
+    "upper": 10.0,
+    "lower": 8.0,
     "history": [
      {
       "d": "115.12.22",
-      "v": 20.0
+      "v": 9.5
      },
      {
       "d": "115.12.23",
-      "v": 46.7
+      "v": 28.2
      },
      {
       "d": "115.12.24",
-      "v": 24.0
-     },
-     {
-      "d": "115.12.26",
-      "v": 28.7
-     },
-     {
-      "d": "115.12.27",
-      "v": 47.1
-     },
-     {
-      "d": "115.12.29",
-      "v": 42.8
-     },
-     {
-      "d": "115.12.30",
-      "v": 26.8
-     },
-     {
-      "d": "115.12.31",
-      "v": 90.0
-     }
-    ]
-   },
-   {
-    "crop": "梨-其他進口",
-    "market": "台北一",
-    "date": "115.12.31",
-    "avg": 133.8,
-    "prev_date": "115.12.30",
-    "prev_avg": 44.4,
-    "change_pct": 201.4,
-    "qty": 150.0,
-    "upper": 57.8,
-    "lower": 57.8,
-    "history": [
-     {
-      "d": "115.12.22",
-      "v": 57.8
-     },
-     {
-      "d": "115.12.23",
-      "v": 62.2
-     },
-     {
-      "d": "115.12.24",
-      "v": 59.4
+      "v": 20.4
      },
      {
       "d": "115.12.25",
-      "v": 51.7
+      "v": 20.0
      },
      {
       "d": "115.12.26",
-      "v": 44.4
-     },
-     {
-      "d": "115.12.27",
-      "v": 52.8
-     },
-     {
-      "d": "115.12.29",
-      "v": 53.2
+      "v": 15.0
      },
      {
       "d": "115.12.30",
-      "v": 44.4
+      "v": 8.6
      },
      {
-      "d": "115.12.31",
-      "v": 133.8
+      "d": "116.01.01",
+      "v": 41.0
      }
     ]
    },
@@ -2383,212 +2327,254 @@
     ]
    },
    {
-    "crop": "絲瓜-其他",
-    "market": "台北二",
-    "date": "115.12.31",
-    "avg": 70.0,
-    "prev_date": "115.12.30",
-    "prev_avg": 25.0,
-    "change_pct": 180.0,
-    "qty": 185.0,
-    "upper": 43.4,
-    "lower": 38.0,
+    "crop": "椰子-剝殼",
+    "market": "台北一",
+    "date": "116.01.01",
+    "avg": 38.5,
+    "prev_date": "115.12.29",
+    "prev_avg": 15.0,
+    "change_pct": 156.7,
+    "qty": 90.0,
+    "upper": 10.0,
+    "lower": 10.0,
     "history": [
      {
       "d": "115.12.22",
-      "v": 39.1
+      "v": 10.0
      },
      {
       "d": "115.12.23",
+      "v": 12.0
+     },
+     {
+      "d": "115.12.26",
+      "v": 31.5
+     },
+     {
+      "d": "115.12.29",
+      "v": 15.0
+     },
+     {
+      "d": "116.01.01",
+      "v": 38.5
+     }
+    ]
+   },
+   {
+    "crop": "芥藍菜",
+    "market": "台北二",
+    "date": "116.01.01",
+    "avg": 73.4,
+    "prev_date": "115.12.31",
+    "prev_avg": 29.3,
+    "change_pct": 150.5,
+    "qty": 500.0,
+    "upper": 77.2,
+    "lower": 24.0,
+    "history": [
+     {
+      "d": "115.12.22",
+      "v": 45.4
+     },
+     {
+      "d": "115.12.23",
+      "v": 30.5
+     },
+     {
+      "d": "115.12.24",
+      "v": 28.6
+     },
+     {
+      "d": "115.12.25",
+      "v": 24.8
+     },
+     {
+      "d": "115.12.26",
+      "v": 47.4
+     },
+     {
+      "d": "115.12.27",
       "v": 50.0
      },
      {
-      "d": "115.12.24",
-      "v": 75.0
-     },
-     {
-      "d": "115.12.25",
-      "v": 43.1
-     },
-     {
-      "d": "115.12.26",
-      "v": 51.7
-     },
-     {
-      "d": "115.12.27",
-      "v": 38.0
-     },
-     {
       "d": "115.12.29",
-      "v": 66.3
+      "v": 48.8
      },
      {
       "d": "115.12.30",
-      "v": 25.0
+      "v": 63.9
      },
      {
       "d": "115.12.31",
-      "v": 70.0
+      "v": 29.3
+     },
+     {
+      "d": "116.01.01",
+      "v": 73.4
      }
     ]
    },
    {
-    "crop": "洋香瓜-阿露斯",
-    "market": "台北二",
-    "date": "115.12.31",
-    "avg": 89.6,
-    "prev_date": "115.12.29",
-    "prev_avg": 32.8,
-    "change_pct": 173.2,
-    "qty": 868.0,
-    "upper": 177.4,
-    "lower": 69.9,
-    "history": [
-     {
-      "d": "115.12.22",
-      "v": 122.5
-     },
-     {
-      "d": "115.12.23",
-      "v": 109.8
-     },
-     {
-      "d": "115.12.24",
-      "v": 121.1
-     },
-     {
-      "d": "115.12.25",
-      "v": 137.8
-     },
-     {
-      "d": "115.12.26",
-      "v": 69.5
-     },
-     {
-      "d": "115.12.27",
-      "v": 63.5
-     },
-     {
-      "d": "115.12.29",
-      "v": 32.8
-     },
-     {
-      "d": "115.12.31",
-      "v": 89.6
-     }
-    ]
-   },
-   {
-    "crop": "草莓-進口",
-    "market": "台北二",
-    "date": "115.12.31",
-    "avg": 553.3,
-    "prev_date": "115.12.30",
-    "prev_avg": 210.6,
-    "change_pct": 162.7,
-    "qty": 144.0,
-    "upper": 719.5,
-    "lower": 333.3,
-    "history": [
-     {
-      "d": "115.12.22",
-      "v": 411.6
-     },
-     {
-      "d": "115.12.23",
-      "v": 404.2
-     },
-     {
-      "d": "115.12.24",
-      "v": 499.2
-     },
-     {
-      "d": "115.12.25",
-      "v": 450.8
-     },
-     {
-      "d": "115.12.26",
-      "v": 437.0
-     },
-     {
-      "d": "115.12.27",
-      "v": 454.5
-     },
-     {
-      "d": "115.12.29",
-      "v": 512.8
-     },
-     {
-      "d": "115.12.30",
-      "v": 210.6
-     },
-     {
-      "d": "115.12.31",
-      "v": 553.3
-     }
-    ]
-   },
-   {
-    "crop": "甜橙-其他",
+    "crop": "百合",
     "market": "台北一",
-    "date": "115.12.29",
-    "avg": 25.0,
+    "date": "116.01.01",
+    "avg": 400.0,
+    "prev_date": "115.12.31",
+    "prev_avg": 180.0,
+    "change_pct": 122.2,
+    "qty": 25.0,
+    "upper": 400.0,
+    "lower": 400.0,
+    "history": [
+     {
+      "d": "115.12.23",
+      "v": 400.0
+     },
+     {
+      "d": "115.12.25",
+      "v": 400.0
+     },
+     {
+      "d": "115.12.30",
+      "v": 180.0
+     },
+     {
+      "d": "115.12.31",
+      "v": 180.0
+     },
+     {
+      "d": "116.01.01",
+      "v": 400.0
+     }
+    ]
+   },
+   {
+    "crop": "辣椒-青小",
+    "market": "台北一",
+    "date": "116.01.01",
+    "avg": 43.4,
+    "prev_date": "115.12.31",
+    "prev_avg": 19.7,
+    "change_pct": 120.3,
+    "qty": 458.0,
+    "upper": 38.7,
+    "lower": 17.6,
+    "history": [
+     {
+      "d": "115.12.22",
+      "v": 28.5
+     },
+     {
+      "d": "115.12.23",
+      "v": 27.2
+     },
+     {
+      "d": "115.12.24",
+      "v": 28.8
+     },
+     {
+      "d": "115.12.25",
+      "v": 27.9
+     },
+     {
+      "d": "115.12.26",
+      "v": 30.8
+     },
+     {
+      "d": "115.12.27",
+      "v": 30.1
+     },
+     {
+      "d": "115.12.29",
+      "v": 31.0
+     },
+     {
+      "d": "115.12.30",
+      "v": 27.9
+     },
+     {
+      "d": "115.12.31",
+      "v": 19.7
+     },
+     {
+      "d": "116.01.01",
+      "v": 43.4
+     }
+    ]
+   },
+   {
+    "crop": "包心白-冬白芽",
+    "market": "台北一",
+    "date": "116.01.01",
+    "avg": 61.8,
     "prev_date": "115.12.27",
-    "prev_avg": 10.9,
-    "change_pct": 129.4,
-    "qty": 207.0,
-    "upper": 14.4,
-    "lower": 12.6,
+    "prev_avg": 28.2,
+    "change_pct": 119.1,
+    "qty": 229.0,
+    "upper": 88.0,
+    "lower": 36.2,
     "history": [
      {
       "d": "115.12.22",
-      "v": 13.2
+      "v": 64.9
+     },
+     {
+      "d": "115.12.23",
+      "v": 46.5
+     },
+     {
+      "d": "115.12.24",
+      "v": 18.5
+     },
+     {
+      "d": "115.12.25",
+      "v": 18.0
      },
      {
       "d": "115.12.26",
-      "v": 27.0
+      "v": 31.5
      },
      {
       "d": "115.12.27",
-      "v": 10.9
+      "v": 28.2
      },
      {
-      "d": "115.12.29",
-      "v": 25.0
+      "d": "116.01.01",
+      "v": 61.8
      }
     ]
    },
    {
-    "crop": "甜椒-彩色種 其他",
-    "market": "台北一",
-    "date": "115.12.31",
-    "avg": 60.2,
-    "prev_date": "115.12.30",
-    "prev_avg": 28.4,
-    "change_pct": 112.0,
-    "qty": 51.0,
-    "upper": 85.0,
-    "lower": 60.0,
+    "crop": "洋香瓜-新疆",
+    "market": "台北二",
+    "date": "116.01.01",
+    "avg": 104.9,
+    "prev_date": "115.12.31",
+    "prev_avg": 47.9,
+    "change_pct": 119.0,
+    "qty": 4727.0,
+    "upper": 97.8,
+    "lower": 16.2,
     "history": [
      {
       "d": "115.12.22",
-      "v": 71.3
+      "v": 46.5
      },
      {
       "d": "115.12.23",
-      "v": 58.4
+      "v": 47.9
      },
      {
       "d": "115.12.24",
-      "v": 54.1
+      "v": 82.9
      },
      {
       "d": "115.12.25",
-      "v": 48.9
+      "v": 77.7
      },
      {
       "d": "115.12.26",
-      "v": 59.8
+      "v": 83.7
      },
      {
       "d": "115.12.27",
@@ -2596,115 +2582,95 @@
      },
      {
       "d": "115.12.29",
-      "v": 39.3
+      "v": 83.2
      },
      {
       "d": "115.12.30",
-      "v": 28.4
+      "v": 45.3
      },
      {
       "d": "115.12.31",
-      "v": 60.2
+      "v": 47.9
+     },
+     {
+      "d": "116.01.01",
+      "v": 104.9
      }
     ]
    },
    {
-    "crop": "薯蕷-樹薯",
-    "market": "台北一",
-    "date": "115.12.31",
-    "avg": 25.5,
-    "prev_date": "115.12.30",
-    "prev_avg": 12.4,
-    "change_pct": 105.6,
-    "qty": 23.0,
-    "upper": 20.0,
-    "lower": 20.0,
-    "history": [
-     {
-      "d": "115.12.22",
-      "v": 20.0
-     },
-     {
-      "d": "115.12.23",
-      "v": 26.5
-     },
-     {
-      "d": "115.12.24",
-      "v": 33.3
-     },
-     {
-      "d": "115.12.25",
-      "v": 22.9
-     },
-     {
-      "d": "115.12.26",
-      "v": 27.9
-     },
-     {
-      "d": "115.12.27",
-      "v": 18.4
-     },
-     {
-      "d": "115.12.29",
-      "v": 23.2
-     },
-     {
-      "d": "115.12.30",
-      "v": 12.4
-     },
-     {
-      "d": "115.12.31",
-      "v": 25.5
-     }
-    ]
-   },
-   {
-    "crop": "洋香瓜-網狀綠肉",
+    "crop": "木瓜-日昇種",
     "market": "台北二",
-    "date": "115.12.31",
-    "avg": 34.3,
-    "prev_date": "115.12.30",
-    "prev_avg": 17.0,
-    "change_pct": 101.8,
-    "qty": 540.0,
-    "upper": 64.1,
-    "lower": 15.0,
+    "date": "116.01.01",
+    "avg": 92.5,
+    "prev_date": "115.12.31",
+    "prev_avg": 42.5,
+    "change_pct": 117.6,
+    "qty": 240.0,
+    "upper": 344.4,
+    "lower": 84.1,
     "history": [
      {
       "d": "115.12.22",
-      "v": 29.6
+      "v": 260.8
      },
      {
       "d": "115.12.23",
-      "v": 20.4
+      "v": 98.4
      },
      {
       "d": "115.12.24",
-      "v": 19.8
+      "v": 58.9
      },
      {
       "d": "115.12.25",
-      "v": 22.0
+      "v": 136.6
      },
      {
       "d": "115.12.26",
-      "v": 19.2
+      "v": 68.1
      },
      {
       "d": "115.12.27",
-      "v": 19.8
+      "v": 62.0
      },
      {
       "d": "115.12.29",
-      "v": 19.2
+      "v": 135.0
      },
      {
       "d": "115.12.30",
-      "v": 17.0
+      "v": 70.4
      },
      {
       "d": "115.12.31",
-      "v": 34.3
+      "v": 42.5
+     },
+     {
+      "d": "116.01.01",
+      "v": 92.5
+     }
+    ]
+   },
+   {
+    "crop": "枇杷-茂木",
+    "market": "台北一",
+    "date": "116.01.01",
+    "avg": 142.3,
+    "prev_date": "115.12.29",
+    "prev_avg": 70.0,
+    "change_pct": 103.3,
+    "qty": 35.0,
+    "upper": 70.0,
+    "lower": 70.0,
+    "history": [
+     {
+      "d": "115.12.29",
+      "v": 70.0
+     },
+     {
+      "d": "116.01.01",
+      "v": 142.3
      }
     ]
    },
@@ -2743,74 +2709,378 @@
     ]
    },
    {
-    "crop": "蓮霧-其他",
+    "crop": "海梨柑",
     "market": "台北一",
-    "date": "115.12.27",
-    "avg": 72.5,
-    "prev_date": "115.12.22",
-    "prev_avg": 515.0,
-    "change_pct": -85.9,
-    "qty": 8.0,
-    "upper": 530.0,
-    "lower": 500.0,
+    "date": "116.01.01",
+    "avg": 29.6,
+    "prev_date": "115.12.31",
+    "prev_avg": 15.2,
+    "change_pct": 94.7,
+    "qty": 1296.0,
+    "upper": 15.0,
+    "lower": 9.4,
     "history": [
      {
       "d": "115.12.22",
-      "v": 515.0
+      "v": 13.2
      },
      {
-      "d": "115.12.27",
-      "v": 72.5
+      "d": "115.12.23",
+      "v": 12.6
+     },
+     {
+      "d": "115.12.26",
+      "v": 11.0
+     },
+     {
+      "d": "115.12.29",
+      "v": 13.8
+     },
+     {
+      "d": "115.12.30",
+      "v": 15.8
+     },
+     {
+      "d": "115.12.31",
+      "v": 15.2
+     },
+     {
+      "d": "116.01.01",
+      "v": 29.6
      }
     ]
    },
    {
-    "crop": "隼人瓜",
+    "crop": "番石榴-紅心",
     "market": "台北二",
-    "date": "115.12.31",
-    "avg": 30.5,
-    "prev_date": "115.12.30",
-    "prev_avg": 16.5,
-    "change_pct": 84.8,
-    "qty": 1257.0,
-    "upper": 27.6,
-    "lower": 4.0,
+    "date": "116.01.01",
+    "avg": 78.3,
+    "prev_date": "115.12.31",
+    "prev_avg": 40.5,
+    "change_pct": 93.3,
+    "qty": 140.0,
+    "upper": 92.3,
+    "lower": 68.9,
     "history": [
      {
       "d": "115.12.22",
-      "v": 16.7
+      "v": 77.8
      },
      {
       "d": "115.12.23",
-      "v": 19.4
+      "v": 60.1
      },
      {
       "d": "115.12.24",
-      "v": 17.8
+      "v": 61.7
      },
      {
       "d": "115.12.25",
-      "v": 16.1
+      "v": 56.9
      },
      {
       "d": "115.12.26",
-      "v": 17.3
+      "v": 58.4
      },
      {
       "d": "115.12.27",
-      "v": 16.3
+      "v": 58.3
      },
      {
       "d": "115.12.29",
-      "v": 17.6
+      "v": 70.3
      },
      {
       "d": "115.12.30",
-      "v": 16.5
+      "v": 68.2
      },
      {
       "d": "115.12.31",
-      "v": 30.5
+      "v": 40.5
+     },
+     {
+      "d": "116.01.01",
+      "v": 78.3
+     }
+    ]
+   },
+   {
+    "crop": "皇宮菜-大葉",
+    "market": "台北二",
+    "date": "116.01.01",
+    "avg": 100.0,
+    "prev_date": "115.12.31",
+    "prev_avg": 51.8,
+    "change_pct": 93.1,
+    "qty": 16.0,
+    "upper": 55.0,
+    "lower": 35.0,
+    "history": [
+     {
+      "d": "115.12.22",
+      "v": 45.6
+     },
+     {
+      "d": "115.12.23",
+      "v": 58.8
+     },
+     {
+      "d": "115.12.24",
+      "v": 55.0
+     },
+     {
+      "d": "115.12.25",
+      "v": 68.7
+     },
+     {
+      "d": "115.12.26",
+      "v": 60.9
+     },
+     {
+      "d": "115.12.27",
+      "v": 58.0
+     },
+     {
+      "d": "115.12.29",
+      "v": 57.9
+     },
+     {
+      "d": "115.12.30",
+      "v": 37.7
+     },
+     {
+      "d": "115.12.31",
+      "v": 51.8
+     },
+     {
+      "d": "116.01.01",
+      "v": 100.0
+     }
+    ]
+   },
+   {
+    "crop": "扁蒲-長形",
+    "market": "台北二",
+    "date": "116.01.01",
+    "avg": 20.0,
+    "prev_date": "115.12.30",
+    "prev_avg": 10.4,
+    "change_pct": 92.3,
+    "qty": 44.0,
+    "upper": 18.0,
+    "lower": 18.0,
+    "history": [
+     {
+      "d": "115.12.24",
+      "v": 18.0
+     },
+     {
+      "d": "115.12.26",
+      "v": 19.0
+     },
+     {
+      "d": "115.12.27",
+      "v": 15.0
+     },
+     {
+      "d": "115.12.29",
+      "v": 16.0
+     },
+     {
+      "d": "115.12.30",
+      "v": 10.4
+     },
+     {
+      "d": "116.01.01",
+      "v": 20.0
+     }
+    ]
+   },
+   {
+    "crop": "皇宮菜-小葉",
+    "market": "台北二",
+    "date": "116.01.01",
+    "avg": 95.2,
+    "prev_date": "115.12.31",
+    "prev_avg": 49.5,
+    "change_pct": 92.3,
+    "qty": 143.0,
+    "upper": 142.1,
+    "lower": 58.0,
+    "history": [
+     {
+      "d": "115.12.22",
+      "v": 101.6
+     },
+     {
+      "d": "115.12.23",
+      "v": 60.6
+     },
+     {
+      "d": "115.12.24",
+      "v": 90.3
+     },
+     {
+      "d": "115.12.25",
+      "v": 81.7
+     },
+     {
+      "d": "115.12.26",
+      "v": 92.9
+     },
+     {
+      "d": "115.12.27",
+      "v": 97.5
+     },
+     {
+      "d": "115.12.29",
+      "v": 69.0
+     },
+     {
+      "d": "115.12.30",
+      "v": 47.4
+     },
+     {
+      "d": "115.12.31",
+      "v": 49.5
+     },
+     {
+      "d": "116.01.01",
+      "v": 95.2
+     }
+    ]
+   },
+   {
+    "crop": "晚香玉筍",
+    "market": "台北一",
+    "date": "116.01.01",
+    "avg": 167.5,
+    "prev_date": "115.12.31",
+    "prev_avg": 90.0,
+    "change_pct": 86.1,
+    "qty": 18.0,
+    "upper": 120.0,
+    "lower": 90.0,
+    "history": [
+     {
+      "d": "115.12.22",
+      "v": 98.3
+     },
+     {
+      "d": "115.12.23",
+      "v": 100.0
+     },
+     {
+      "d": "115.12.24",
+      "v": 94.7
+     },
+     {
+      "d": "115.12.25",
+      "v": 203.6
+     },
+     {
+      "d": "115.12.26",
+      "v": 121.1
+     },
+     {
+      "d": "115.12.27",
+      "v": 265.0
+     },
+     {
+      "d": "115.12.29",
+      "v": 115.7
+     },
+     {
+      "d": "115.12.30",
+      "v": 120.0
+     },
+     {
+      "d": "115.12.31",
+      "v": 90.0
+     },
+     {
+      "d": "116.01.01",
+      "v": 167.5
+     }
+    ]
+   },
+   {
+    "crop": "萵苣菜-其他",
+    "market": "台北二",
+    "date": "116.01.01",
+    "avg": 107.8,
+    "prev_date": "115.12.31",
+    "prev_avg": 58.2,
+    "change_pct": 85.2,
+    "qty": 317.0,
+    "upper": 105.8,
+    "lower": 20.0,
+    "history": [
+     {
+      "d": "115.12.22",
+      "v": 60.5
+     },
+     {
+      "d": "115.12.23",
+      "v": 61.0
+     },
+     {
+      "d": "115.12.24",
+      "v": 60.5
+     },
+     {
+      "d": "115.12.25",
+      "v": 53.5
+     },
+     {
+      "d": "115.12.26",
+      "v": 77.2
+     },
+     {
+      "d": "115.12.27",
+      "v": 78.3
+     },
+     {
+      "d": "115.12.29",
+      "v": 88.7
+     },
+     {
+      "d": "115.12.30",
+      "v": 83.8
+     },
+     {
+      "d": "115.12.31",
+      "v": 58.2
+     },
+     {
+      "d": "116.01.01",
+      "v": 107.8
+     }
+    ]
+   },
+   {
+    "crop": "洛神花",
+    "market": "台北一",
+    "date": "116.01.01",
+    "avg": 37.0,
+    "prev_date": "115.12.24",
+    "prev_avg": 20.0,
+    "change_pct": 85.0,
+    "qty": 36.0,
+    "upper": 23.0,
+    "lower": 23.0,
+    "history": [
+     {
+      "d": "115.12.23",
+      "v": 23.0
+     },
+     {
+      "d": "115.12.24",
+      "v": 20.0
+     },
+     {
+      "d": "116.01.01",
+      "v": 37.0
      }
     ]
    },
@@ -2841,106 +3111,6 @@
      {
       "d": "115.12.31",
       "v": 8.0
-     }
-    ]
-   },
-   {
-    "crop": "萵苣菜-水耕",
-    "market": "台北一",
-    "date": "115.12.31",
-    "avg": 91.0,
-    "prev_date": "115.12.30",
-    "prev_avg": 49.6,
-    "change_pct": 83.5,
-    "qty": 2685.0,
-    "upper": 57.5,
-    "lower": 41.9,
-    "history": [
-     {
-      "d": "115.12.22",
-      "v": 50.5
-     },
-     {
-      "d": "115.12.23",
-      "v": 49.8
-     },
-     {
-      "d": "115.12.24",
-      "v": 51.3
-     },
-     {
-      "d": "115.12.25",
-      "v": 53.1
-     },
-     {
-      "d": "115.12.26",
-      "v": 52.3
-     },
-     {
-      "d": "115.12.27",
-      "v": 68.8
-     },
-     {
-      "d": "115.12.29",
-      "v": 62.1
-     },
-     {
-      "d": "115.12.30",
-      "v": 49.6
-     },
-     {
-      "d": "115.12.31",
-      "v": 91.0
-     }
-    ]
-   },
-   {
-    "crop": "茄子-日本種",
-    "market": "台北一",
-    "date": "115.12.31",
-    "avg": 38.7,
-    "prev_date": "115.12.30",
-    "prev_avg": 21.1,
-    "change_pct": 83.4,
-    "qty": 535.0,
-    "upper": 19.9,
-    "lower": 10.2,
-    "history": [
-     {
-      "d": "115.12.22",
-      "v": 14.0
-     },
-     {
-      "d": "115.12.23",
-      "v": 13.5
-     },
-     {
-      "d": "115.12.24",
-      "v": 18.5
-     },
-     {
-      "d": "115.12.25",
-      "v": 20.7
-     },
-     {
-      "d": "115.12.26",
-      "v": 19.6
-     },
-     {
-      "d": "115.12.27",
-      "v": 18.4
-     },
-     {
-      "d": "115.12.29",
-      "v": 22.3
-     },
-     {
-      "d": "115.12.30",
-      "v": 21.1
-     },
-     {
-      "d": "115.12.31",
-      "v": 38.7
      }
     ]
    },
@@ -2987,422 +3157,782 @@
     ]
    },
    {
-    "crop": "雜柑-進口",
+    "crop": "蕨菜-山蘇",
     "market": "台北二",
-    "date": "115.12.31",
-    "avg": 466.7,
-    "prev_date": "115.12.30",
-    "prev_avg": 262.8,
-    "change_pct": 77.6,
-    "qty": 58.0,
-    "upper": 488.9,
-    "lower": 333.3,
+    "date": "116.01.01",
+    "avg": 154.3,
+    "prev_date": "115.12.31",
+    "prev_avg": 85.0,
+    "change_pct": 81.5,
+    "qty": 37.0,
+    "upper": 230.0,
+    "lower": 95.0,
     "history": [
      {
       "d": "115.12.22",
-      "v": 431.0
-     },
-     {
-      "d": "115.12.23",
-      "v": 438.9
+      "v": 184.6
      },
      {
       "d": "115.12.24",
-      "v": 481.2
+      "v": 112.8
      },
      {
       "d": "115.12.25",
-      "v": 391.1
+      "v": 230.0
      },
      {
       "d": "115.12.26",
-      "v": 375.6
+      "v": 179.5
      },
      {
       "d": "115.12.27",
-      "v": 419.4
+      "v": 230.0
      },
      {
       "d": "115.12.29",
-      "v": 257.0
+      "v": 196.0
      },
      {
       "d": "115.12.30",
-      "v": 262.8
-     },
-     {
-      "d": "115.12.31",
-      "v": 466.7
-     }
-    ]
-   },
-   {
-    "crop": "梨-其他進口",
-    "market": "台北二",
-    "date": "115.12.31",
-    "avg": 134.4,
-    "prev_date": "115.12.30",
-    "prev_avg": 76.2,
-    "change_pct": 76.4,
-    "qty": 1740.0,
-    "upper": 96.9,
-    "lower": 62.2,
-    "history": [
-     {
-      "d": "115.12.22",
-      "v": 70.6
-     },
-     {
-      "d": "115.12.23",
-      "v": 81.0
-     },
-     {
-      "d": "115.12.24",
-      "v": 64.7
-     },
-     {
-      "d": "115.12.25",
-      "v": 66.7
-     },
-     {
-      "d": "115.12.26",
-      "v": 48.9
-     },
-     {
-      "d": "115.12.27",
-      "v": 105.8
-     },
-     {
-      "d": "115.12.29",
-      "v": 76.6
-     },
-     {
-      "d": "115.12.30",
-      "v": 76.2
-     },
-     {
-      "d": "115.12.31",
-      "v": 134.4
-     }
-    ]
-   },
-   {
-    "crop": "苦瓜-山苦瓜",
-    "market": "台北二",
-    "date": "115.12.31",
-    "avg": 102.0,
-    "prev_date": "115.12.25",
-    "prev_avg": 58.0,
-    "change_pct": 75.9,
-    "qty": 14.0,
-    "upper": 80.0,
-    "lower": 80.0,
-    "history": [
-     {
-      "d": "115.12.23",
-      "v": 80.0
-     },
-     {
-      "d": "115.12.25",
-      "v": 58.0
-     },
-     {
-      "d": "115.12.31",
-      "v": 102.0
-     }
-    ]
-   },
-   {
-    "crop": "豌豆-豆莢",
-    "market": "台北二",
-    "date": "115.12.31",
-    "avg": 100.0,
-    "prev_date": "115.12.29",
-    "prev_avg": 57.7,
-    "change_pct": 73.3,
-    "qty": 10.0,
-    "upper": 100.0,
-    "lower": 100.0,
-    "history": [
-     {
-      "d": "115.12.23",
-      "v": 100.0
-     },
-     {
-      "d": "115.12.25",
-      "v": 85.5
-     },
-     {
-      "d": "115.12.29",
-      "v": 57.7
-     },
-     {
-      "d": "115.12.31",
-      "v": 100.0
-     }
-    ]
-   },
-   {
-    "crop": "薯蕷-白薯蕷 人參",
-    "market": "台北一",
-    "date": "115.12.31",
-    "avg": 85.0,
-    "prev_date": "115.12.30",
-    "prev_avg": 50.0,
-    "change_pct": 70.0,
-    "qty": 153.0,
-    "upper": 55.0,
-    "lower": 36.7,
-    "history": [
-     {
-      "d": "115.12.22",
-      "v": 50.4
-     },
-     {
-      "d": "115.12.23",
-      "v": 58.2
-     },
-     {
-      "d": "115.12.24",
-      "v": 64.4
-     },
-     {
-      "d": "115.12.25",
-      "v": 63.2
-     },
-     {
-      "d": "115.12.26",
-      "v": 54.9
-     },
-     {
-      "d": "115.12.27",
-      "v": 44.0
-     },
-     {
-      "d": "115.12.29",
-      "v": 54.6
-     },
-     {
-      "d": "115.12.30",
-      "v": 50.0
+      "v": 160.0
      },
      {
       "d": "115.12.31",
       "v": 85.0
+     },
+     {
+      "d": "116.01.01",
+      "v": 154.3
      }
     ]
    },
    {
-    "crop": "包心白-包頭蓮",
-    "market": "台北二",
-    "date": "115.12.31",
-    "avg": 21.0,
-    "prev_date": "115.12.30",
-    "prev_avg": 12.4,
-    "change_pct": 69.4,
-    "qty": 5000.0,
-    "upper": 13.0,
-    "lower": 8.5,
+    "crop": "萵苣菜-綠捲",
+    "market": "台北一",
+    "date": "116.01.01",
+    "avg": 108.0,
+    "prev_date": "115.12.31",
+    "prev_avg": 60.0,
+    "change_pct": 80.0,
+    "qty": 98.0,
+    "upper": 144.8,
+    "lower": 64.7,
     "history": [
      {
       "d": "115.12.22",
-      "v": 10.3
+      "v": 91.8
      },
      {
       "d": "115.12.23",
-      "v": 9.3
+      "v": 119.5
      },
      {
       "d": "115.12.24",
-      "v": 11.2
+      "v": 108.3
      },
      {
       "d": "115.12.25",
-      "v": 12.4
+      "v": 89.5
      },
      {
       "d": "115.12.26",
-      "v": 16.2
+      "v": 104.3
      },
      {
       "d": "115.12.27",
-      "v": 18.1
+      "v": 100.0
      },
      {
       "d": "115.12.29",
-      "v": 15.4
+      "v": 93.0
      },
      {
       "d": "115.12.30",
-      "v": 12.4
+      "v": 64.1
      },
      {
       "d": "115.12.31",
-      "v": 21.0
+      "v": 60.0
+     },
+     {
+      "d": "116.01.01",
+      "v": 108.0
      }
     ]
    },
    {
-    "crop": "桃子-甜桃進口",
-    "market": "台北一",
-    "date": "115.12.31",
-    "avg": 66.7,
-    "prev_date": "115.12.27",
-    "prev_avg": 216.7,
-    "change_pct": -69.2,
-    "qty": 90.0,
-    "upper": 111.1,
-    "lower": 111.1,
+    "crop": "蓮霧-巴掌蓮霧",
+    "market": "台北二",
+    "date": "116.01.01",
+    "avg": 105.0,
+    "prev_date": "115.12.30",
+    "prev_avg": 510.3,
+    "change_pct": -79.4,
+    "qty": 6.0,
+    "upper": 650.0,
+    "lower": 620.0,
     "history": [
      {
+      "d": "115.12.23",
+      "v": 630.0
+     },
+     {
+      "d": "115.12.24",
+      "v": 665.0
+     },
+     {
       "d": "115.12.25",
-      "v": 111.1
+      "v": 616.0
      },
      {
-      "d": "115.12.27",
-      "v": 216.7
+      "d": "115.12.29",
+      "v": 620.0
      },
      {
-      "d": "115.12.31",
-      "v": 66.7
+      "d": "115.12.30",
+      "v": 510.3
+     },
+     {
+      "d": "116.01.01",
+      "v": 105.0
      }
     ]
    },
    {
-    "crop": "牛蒡",
+    "crop": "萵苣菜-廣東菜",
     "market": "台北一",
-    "date": "115.12.31",
-    "avg": 35.4,
-    "prev_date": "115.12.30",
-    "prev_avg": 21.4,
-    "change_pct": 65.4,
-    "qty": 140.0,
-    "upper": 45.0,
-    "lower": 45.0,
+    "date": "116.01.01",
+    "avg": 40.8,
+    "prev_date": "115.12.31",
+    "prev_avg": 22.8,
+    "change_pct": 78.9,
+    "qty": 510.0,
+    "upper": 59.2,
+    "lower": 10.0,
     "history": [
      {
       "d": "115.12.22",
+      "v": 22.0
+     },
+     {
+      "d": "115.12.23",
+      "v": 24.6
+     },
+     {
+      "d": "115.12.24",
+      "v": 36.8
+     },
+     {
+      "d": "115.12.25",
+      "v": 40.3
+     },
+     {
+      "d": "115.12.26",
+      "v": 35.9
+     },
+     {
+      "d": "115.12.27",
+      "v": 30.6
+     },
+     {
+      "d": "115.12.29",
+      "v": 38.7
+     },
+     {
+      "d": "115.12.30",
+      "v": 25.8
+     },
+     {
+      "d": "115.12.31",
+      "v": 22.8
+     },
+     {
+      "d": "116.01.01",
+      "v": 40.8
+     }
+    ]
+   },
+   {
+    "crop": "南瓜-黃如意",
+    "market": "台北二",
+    "date": "116.01.01",
+    "avg": 16.9,
+    "prev_date": "115.12.31",
+    "prev_avg": 80.0,
+    "change_pct": -78.9,
+    "qty": 30.0,
+    "upper": 24.0,
+    "lower": 24.0,
+    "history": [
+     {
+      "d": "115.12.23",
+      "v": 24.0
+     },
+     {
+      "d": "115.12.24",
+      "v": 46.2
+     },
+     {
+      "d": "115.12.25",
+      "v": 26.4
+     },
+     {
+      "d": "115.12.26",
+      "v": 25.0
+     },
+     {
+      "d": "115.12.27",
+      "v": 55.7
+     },
+     {
+      "d": "115.12.29",
+      "v": 84.3
+     },
+     {
+      "d": "115.12.31",
+      "v": 80.0
+     },
+     {
+      "d": "116.01.01",
+      "v": 16.9
+     }
+    ]
+   },
+   {
+    "crop": "菠菜-角葉",
+    "market": "台北二",
+    "date": "116.01.01",
+    "avg": 50.1,
+    "prev_date": "115.12.31",
+    "prev_avg": 28.3,
+    "change_pct": 77.0,
+    "qty": 100.0,
+    "upper": 61.0,
+    "lower": 61.0,
+    "history": [
+     {
+      "d": "115.12.23",
+      "v": 61.0
+     },
+     {
+      "d": "115.12.24",
+      "v": 55.0
+     },
+     {
+      "d": "115.12.25",
+      "v": 48.6
+     },
+     {
+      "d": "115.12.26",
+      "v": 45.3
+     },
+     {
+      "d": "115.12.27",
+      "v": 68.7
+     },
+     {
+      "d": "115.12.29",
+      "v": 53.0
+     },
+     {
+      "d": "115.12.30",
       "v": 45.0
      },
+     {
+      "d": "115.12.31",
+      "v": 28.3
+     },
+     {
+      "d": "116.01.01",
+      "v": 50.1
+     }
+    ]
+   },
+   {
+    "crop": "薑-其他",
+    "market": "台北二",
+    "date": "116.01.01",
+    "avg": 150.0,
+    "prev_date": "115.12.31",
+    "prev_avg": 85.0,
+    "change_pct": 76.5,
+    "qty": 15.0,
+    "upper": 30.0,
+    "lower": 30.0,
+    "history": [
      {
       "d": "115.12.23",
       "v": 30.0
      },
      {
       "d": "115.12.24",
-      "v": 21.9
+      "v": 27.8
      },
      {
       "d": "115.12.25",
-      "v": 18.0
-     },
-     {
-      "d": "115.12.27",
-      "v": 45.0
-     },
-     {
-      "d": "115.12.29",
-      "v": 20.0
-     },
-     {
-      "d": "115.12.30",
-      "v": 21.4
-     },
-     {
-      "d": "115.12.31",
-      "v": 35.4
-     }
-    ]
-   },
-   {
-    "crop": "珊瑚菇",
-    "market": "台北二",
-    "date": "115.12.31",
-    "avg": 120.0,
-    "prev_date": "115.12.30",
-    "prev_avg": 73.0,
-    "change_pct": 64.4,
-    "qty": 3.0,
-    "upper": 120.0,
-    "lower": 120.0,
-    "history": [
-     {
-      "d": "115.12.23",
-      "v": 120.0
-     },
-     {
-      "d": "115.12.25",
-      "v": 108.2
+      "v": 44.9
      },
      {
       "d": "115.12.26",
-      "v": 120.0
-     },
-     {
-      "d": "115.12.27",
-      "v": 120.0
+      "v": 36.9
      },
      {
       "d": "115.12.29",
-      "v": 88.7
+      "v": 46.7
      },
      {
       "d": "115.12.30",
-      "v": 73.0
+      "v": 75.0
      },
      {
       "d": "115.12.31",
-      "v": 120.0
+      "v": 85.0
+     },
+     {
+      "d": "116.01.01",
+      "v": 150.0
      }
     ]
    },
    {
-    "crop": "馬鈴薯-本產",
-    "market": "台北二",
-    "date": "115.12.31",
-    "avg": 49.3,
-    "prev_date": "115.12.30",
-    "prev_avg": 30.2,
-    "change_pct": 63.2,
-    "qty": 2997.0,
-    "upper": 49.1,
-    "lower": 23.7,
+    "crop": "番石榴-其他",
+    "market": "台北一",
+    "date": "116.01.01",
+    "avg": 85.5,
+    "prev_date": "115.12.31",
+    "prev_avg": 49.0,
+    "change_pct": 74.5,
+    "qty": 59.0,
+    "upper": 35.0,
+    "lower": 26.7,
     "history": [
      {
       "d": "115.12.22",
-      "v": 37.0
+      "v": 32.5
      },
      {
       "d": "115.12.23",
-      "v": 38.0
-     },
-     {
-      "d": "115.12.24",
-      "v": 32.4
+      "v": 53.0
      },
      {
       "d": "115.12.25",
-      "v": 35.7
+      "v": 43.9
      },
      {
       "d": "115.12.26",
-      "v": 29.2
+      "v": 30.0
      },
      {
       "d": "115.12.27",
-      "v": 32.3
+      "v": 29.5
      },
      {
       "d": "115.12.29",
-      "v": 35.9
+      "v": 35.0
      },
      {
       "d": "115.12.30",
-      "v": 30.2
+      "v": 35.0
      },
      {
       "d": "115.12.31",
-      "v": 49.3
+      "v": 49.0
+     },
+     {
+      "d": "116.01.01",
+      "v": 85.5
+     }
+    ]
+   },
+   {
+    "crop": "黃金果",
+    "market": "台北一",
+    "date": "116.01.01",
+    "avg": 76.9,
+    "prev_date": "115.12.31",
+    "prev_avg": 44.3,
+    "change_pct": 73.6,
+    "qty": 795.0,
+    "upper": 150.0,
+    "lower": 47.2,
+    "history": [
+     {
+      "d": "115.12.22",
+      "v": 103.3
+     },
+     {
+      "d": "115.12.23",
+      "v": 66.2
+     },
+     {
+      "d": "115.12.24",
+      "v": 84.3
+     },
+     {
+      "d": "115.12.25",
+      "v": 73.9
+     },
+     {
+      "d": "115.12.26",
+      "v": 116.8
+     },
+     {
+      "d": "115.12.27",
+      "v": 90.0
+     },
+     {
+      "d": "115.12.29",
+      "v": 77.2
+     },
+     {
+      "d": "115.12.30",
+      "v": 67.5
+     },
+     {
+      "d": "115.12.31",
+      "v": 44.3
+     },
+     {
+      "d": "116.01.01",
+      "v": 76.9
+     }
+    ]
+   },
+   {
+    "crop": "萵苣菜-紅捲",
+    "market": "台北一",
+    "date": "116.01.01",
+    "avg": 78.6,
+    "prev_date": "115.12.31",
+    "prev_avg": 46.0,
+    "change_pct": 70.9,
+    "qty": 60.0,
+    "upper": 100.0,
+    "lower": 41.7,
+    "history": [
+     {
+      "d": "115.12.22",
+      "v": 88.3
+     },
+     {
+      "d": "115.12.23",
+      "v": 32.6
+     },
+     {
+      "d": "115.12.24",
+      "v": 36.6
+     },
+     {
+      "d": "115.12.25",
+      "v": 100.0
+     },
+     {
+      "d": "115.12.26",
+      "v": 30.4
+     },
+     {
+      "d": "115.12.27",
+      "v": 35.0
+     },
+     {
+      "d": "115.12.29",
+      "v": 35.6
+     },
+     {
+      "d": "115.12.30",
+      "v": 30.0
+     },
+     {
+      "d": "115.12.31",
+      "v": 46.0
+     },
+     {
+      "d": "116.01.01",
+      "v": 78.6
+     }
+    ]
+   },
+   {
+    "crop": "蠔菇-鮑魚菇",
+    "market": "台北一",
+    "date": "116.01.01",
+    "avg": 33.8,
+    "prev_date": "115.12.31",
+    "prev_avg": 105.0,
+    "change_pct": -67.8,
+    "qty": 312.0,
+    "upper": 83.2,
+    "lower": 44.1,
+    "history": [
+     {
+      "d": "115.12.22",
+      "v": 56.4
+     },
+     {
+      "d": "115.12.23",
+      "v": 48.5
+     },
+     {
+      "d": "115.12.24",
+      "v": 39.2
+     },
+     {
+      "d": "115.12.25",
+      "v": 39.4
+     },
+     {
+      "d": "115.12.26",
+      "v": 105.0
+     },
+     {
+      "d": "115.12.27",
+      "v": 105.0
+     },
+     {
+      "d": "115.12.29",
+      "v": 86.7
+     },
+     {
+      "d": "115.12.30",
+      "v": 105.0
+     },
+     {
+      "d": "115.12.31",
+      "v": 105.0
+     },
+     {
+      "d": "116.01.01",
+      "v": 33.8
+     }
+    ]
+   },
+   {
+    "crop": "萵苣菜-綠捲",
+    "market": "台北二",
+    "date": "116.01.01",
+    "avg": 35.0,
+    "prev_date": "115.12.31",
+    "prev_avg": 105.0,
+    "change_pct": -66.7,
+    "qty": 30.0,
+    "upper": 105.0,
+    "lower": 105.0,
+    "history": [
+     {
+      "d": "115.12.31",
+      "v": 105.0
+     },
+     {
+      "d": "116.01.01",
+      "v": 35.0
+     }
+    ]
+   },
+   {
+    "crop": "小白菜-奶油白",
+    "market": "台北一",
+    "date": "116.01.01",
+    "avg": 38.7,
+    "prev_date": "115.12.31",
+    "prev_avg": 23.4,
+    "change_pct": 65.4,
+    "qty": 1260.0,
+    "upper": 79.5,
+    "lower": 26.1,
+    "history": [
+     {
+      "d": "115.12.22",
+      "v": 51.1
+     },
+     {
+      "d": "115.12.23",
+      "v": 41.3
+     },
+     {
+      "d": "115.12.24",
+      "v": 31.6
+     },
+     {
+      "d": "115.12.25",
+      "v": 30.6
+     },
+     {
+      "d": "115.12.26",
+      "v": 29.0
+     },
+     {
+      "d": "115.12.27",
+      "v": 37.1
+     },
+     {
+      "d": "115.12.29",
+      "v": 29.0
+     },
+     {
+      "d": "115.12.30",
+      "v": 21.2
+     },
+     {
+      "d": "115.12.31",
+      "v": 23.4
+     },
+     {
+      "d": "116.01.01",
+      "v": 38.7
+     }
+    ]
+   },
+   {
+    "crop": "南瓜-黃如意",
+    "market": "台北一",
+    "date": "116.01.01",
+    "avg": 97.2,
+    "prev_date": "115.12.31",
+    "prev_avg": 278.7,
+    "change_pct": -65.1,
+    "qty": 829.0,
+    "upper": 64.5,
+    "lower": 9.7,
+    "history": [
+     {
+      "d": "115.12.22",
+      "v": 30.4
+     },
+     {
+      "d": "115.12.23",
+      "v": 17.4
+     },
+     {
+      "d": "115.12.24",
+      "v": 33.5
+     },
+     {
+      "d": "115.12.25",
+      "v": 34.2
+     },
+     {
+      "d": "115.12.26",
+      "v": 69.2
+     },
+     {
+      "d": "115.12.27",
+      "v": 40.0
+     },
+     {
+      "d": "115.12.29",
+      "v": 173.1
+     },
+     {
+      "d": "115.12.30",
+      "v": 333.9
+     },
+     {
+      "d": "115.12.31",
+      "v": 278.7
+     },
+     {
+      "d": "116.01.01",
+      "v": 97.2
+     }
+    ]
+   },
+   {
+    "crop": "落花生-熟",
+    "market": "台北二",
+    "date": "116.01.01",
+    "avg": 35.0,
+    "prev_date": "115.12.31",
+    "prev_avg": 100.0,
+    "change_pct": -65.0,
+    "qty": 42.0,
+    "upper": 100.0,
+    "lower": 100.0,
+    "history": [
+     {
+      "d": "115.12.22",
+      "v": 100.0
+     },
+     {
+      "d": "115.12.23",
+      "v": 100.0
+     },
+     {
+      "d": "115.12.24",
+      "v": 100.0
+     },
+     {
+      "d": "115.12.25",
+      "v": 100.0
+     },
+     {
+      "d": "115.12.29",
+      "v": 100.0
+     },
+     {
+      "d": "115.12.30",
+      "v": 100.0
+     },
+     {
+      "d": "115.12.31",
+      "v": 100.0
+     },
+     {
+      "d": "116.01.01",
+      "v": 35.0
+     }
+    ]
+   },
+   {
+    "crop": "芥藍菜",
+    "market": "台北一",
+    "date": "116.01.01",
+    "avg": 153.3,
+    "prev_date": "115.12.31",
+    "prev_avg": 93.9,
+    "change_pct": 63.3,
+    "qty": 1545.0,
+    "upper": 48.2,
+    "lower": 22.5,
+    "history": [
+     {
+      "d": "115.12.22",
+      "v": 36.0
+     },
+     {
+      "d": "115.12.23",
+      "v": 37.4
+     },
+     {
+      "d": "115.12.24",
+      "v": 40.7
+     },
+     {
+      "d": "115.12.25",
+      "v": 52.8
+     },
+     {
+      "d": "115.12.26",
+      "v": 63.2
+     },
+     {
+      "d": "115.12.27",
+      "v": 77.4
+     },
+     {
+      "d": "115.12.29",
+      "v": 82.3
+     },
+     {
+      "d": "115.12.30",
+      "v": 86.2
+     },
+     {
+      "d": "115.12.31",
+      "v": 93.9
+     },
+     {
+      "d": "116.01.01",
+      "v": 153.3
      }
     ]
    },
@@ -3463,102 +3993,352 @@
     ]
    },
    {
-    "crop": "茄子-其他",
-    "market": "台北二",
-    "date": "115.12.31",
-    "avg": 41.5,
-    "prev_date": "115.12.30",
-    "prev_avg": 26.1,
-    "change_pct": 59.0,
-    "qty": 252.0,
-    "upper": 32.0,
-    "lower": 22.2,
+    "crop": "甜椒-彩色種 其他",
+    "market": "台北一",
+    "date": "116.01.01",
+    "avg": 23.8,
+    "prev_date": "115.12.31",
+    "prev_avg": 60.2,
+    "change_pct": -60.5,
+    "qty": 51.0,
+    "upper": 85.0,
+    "lower": 60.0,
     "history": [
      {
       "d": "115.12.22",
-      "v": 25.7
+      "v": 71.3
      },
      {
       "d": "115.12.23",
-      "v": 29.7
+      "v": 58.4
      },
      {
       "d": "115.12.24",
-      "v": 33.6
+      "v": 54.1
      },
      {
       "d": "115.12.25",
-      "v": 22.4
+      "v": 48.9
      },
      {
       "d": "115.12.26",
-      "v": 18.8
+      "v": 59.8
      },
      {
       "d": "115.12.27",
-      "v": 20.0
+      "v": 58.1
      },
      {
       "d": "115.12.29",
-      "v": 18.6
+      "v": 39.3
      },
      {
       "d": "115.12.30",
-      "v": 26.1
+      "v": 28.4
      },
      {
       "d": "115.12.31",
-      "v": 41.5
+      "v": 60.2
+     },
+     {
+      "d": "116.01.01",
+      "v": 23.8
      }
     ]
    },
    {
-    "crop": "蘿蔔-櫻桃",
+    "crop": "南瓜-進口 其他",
     "market": "台北一",
-    "date": "115.12.31",
-    "avg": 80.0,
-    "prev_date": "115.12.30",
-    "prev_avg": 50.8,
-    "change_pct": 57.5,
-    "qty": 230.0,
-    "upper": 65.0,
-    "lower": 32.0,
+    "date": "116.01.01",
+    "avg": 8.0,
+    "prev_date": "115.12.29",
+    "prev_avg": 20.0,
+    "change_pct": -60.0,
+    "qty": 70.0,
+    "upper": 25.0,
+    "lower": 25.0,
     "history": [
      {
-      "d": "115.12.22",
-      "v": 45.6
-     },
-     {
-      "d": "115.12.23",
-      "v": 52.2
-     },
-     {
-      "d": "115.12.24",
-      "v": 33.9
-     },
-     {
-      "d": "115.12.25",
-      "v": 43.3
-     },
-     {
-      "d": "115.12.26",
-      "v": 42.5
-     },
-     {
       "d": "115.12.27",
-      "v": 39.7
+      "v": 25.0
      },
      {
       "d": "115.12.29",
-      "v": 55.0
+      "v": 20.0
+     },
+     {
+      "d": "116.01.01",
+      "v": 8.0
+     }
+    ]
+   },
+   {
+    "crop": "柑橘-其他",
+    "market": "台北一",
+    "date": "116.01.01",
+    "avg": 52.3,
+    "prev_date": "115.12.31",
+    "prev_avg": 32.8,
+    "change_pct": 59.5,
+    "qty": 387.0,
+    "upper": 109.6,
+    "lower": 15.0,
+    "history": [
+     {
+      "d": "115.12.22",
+      "v": 48.2
+     },
+     {
+      "d": "115.12.23",
+      "v": 37.5
+     },
+     {
+      "d": "115.12.24",
+      "v": 46.4
+     },
+     {
+      "d": "115.12.25",
+      "v": 30.5
+     },
+     {
+      "d": "115.12.26",
+      "v": 31.8
+     },
+     {
+      "d": "115.12.27",
+      "v": 40.2
+     },
+     {
+      "d": "115.12.29",
+      "v": 43.7
      },
      {
       "d": "115.12.30",
-      "v": 50.8
+      "v": 32.8
      },
      {
       "d": "115.12.31",
-      "v": 80.0
+      "v": 32.8
+     },
+     {
+      "d": "116.01.01",
+      "v": 52.3
+     }
+    ]
+   },
+   {
+    "crop": "鳳梨-金鑽鳳梨",
+    "market": "台北二",
+    "date": "116.01.01",
+    "avg": 32.2,
+    "prev_date": "115.12.31",
+    "prev_avg": 20.2,
+    "change_pct": 59.4,
+    "qty": 1845.0,
+    "upper": 59.9,
+    "lower": 10.7,
+    "history": [
+     {
+      "d": "115.12.22",
+      "v": 32.5
+     },
+     {
+      "d": "115.12.23",
+      "v": 32.4
+     },
+     {
+      "d": "115.12.24",
+      "v": 26.2
+     },
+     {
+      "d": "115.12.25",
+      "v": 28.0
+     },
+     {
+      "d": "115.12.26",
+      "v": 31.1
+     },
+     {
+      "d": "115.12.27",
+      "v": 26.7
+     },
+     {
+      "d": "115.12.29",
+      "v": 19.1
+     },
+     {
+      "d": "115.12.30",
+      "v": 18.8
+     },
+     {
+      "d": "115.12.31",
+      "v": 20.2
+     },
+     {
+      "d": "116.01.01",
+      "v": 32.2
+     }
+    ]
+   },
+   {
+    "crop": "柑橘-其他",
+    "market": "台北二",
+    "date": "116.01.01",
+    "avg": 29.3,
+    "prev_date": "115.12.31",
+    "prev_avg": 18.4,
+    "change_pct": 59.2,
+    "qty": 205.0,
+    "upper": 50.3,
+    "lower": 6.0,
+    "history": [
+     {
+      "d": "115.12.22",
+      "v": 16.7
+     },
+     {
+      "d": "115.12.23",
+      "v": 27.6
+     },
+     {
+      "d": "115.12.24",
+      "v": 31.4
+     },
+     {
+      "d": "115.12.25",
+      "v": 35.2
+     },
+     {
+      "d": "115.12.26",
+      "v": 46.4
+     },
+     {
+      "d": "115.12.27",
+      "v": 23.6
+     },
+     {
+      "d": "115.12.29",
+      "v": 24.4
+     },
+     {
+      "d": "115.12.30",
+      "v": 21.0
+     },
+     {
+      "d": "115.12.31",
+      "v": 18.4
+     },
+     {
+      "d": "116.01.01",
+      "v": 29.3
+     }
+    ]
+   },
+   {
+    "crop": "九層塔",
+    "market": "台北一",
+    "date": "116.01.01",
+    "avg": 91.4,
+    "prev_date": "115.12.31",
+    "prev_avg": 57.5,
+    "change_pct": 59.0,
+    "qty": 1727.0,
+    "upper": 53.0,
+    "lower": 26.2,
+    "history": [
+     {
+      "d": "115.12.22",
+      "v": 43.3
+     },
+     {
+      "d": "115.12.23",
+      "v": 42.7
+     },
+     {
+      "d": "115.12.24",
+      "v": 50.8
+     },
+     {
+      "d": "115.12.25",
+      "v": 51.5
+     },
+     {
+      "d": "115.12.26",
+      "v": 71.5
+     },
+     {
+      "d": "115.12.27",
+      "v": 70.9
+     },
+     {
+      "d": "115.12.29",
+      "v": 71.6
+     },
+     {
+      "d": "115.12.30",
+      "v": 55.4
+     },
+     {
+      "d": "115.12.31",
+      "v": 57.5
+     },
+     {
+      "d": "116.01.01",
+      "v": 91.4
+     }
+    ]
+   },
+   {
+    "crop": "梨-雪梨",
+    "market": "台北二",
+    "date": "116.01.01",
+    "avg": 47.4,
+    "prev_date": "115.12.31",
+    "prev_avg": 30.0,
+    "change_pct": 58.0,
+    "qty": 5274.0,
+    "upper": 57.0,
+    "lower": 10.6,
+    "history": [
+     {
+      "d": "115.12.22",
+      "v": 35.0
+     },
+     {
+      "d": "115.12.23",
+      "v": 37.9
+     },
+     {
+      "d": "115.12.24",
+      "v": 31.1
+     },
+     {
+      "d": "115.12.25",
+      "v": 34.1
+     },
+     {
+      "d": "115.12.26",
+      "v": 37.7
+     },
+     {
+      "d": "115.12.27",
+      "v": 68.5
+     },
+     {
+      "d": "115.12.29",
+      "v": 46.0
+     },
+     {
+      "d": "115.12.30",
+      "v": 25.7
+     },
+     {
+      "d": "115.12.31",
+      "v": 30.0
+     },
+     {
+      "d": "116.01.01",
+      "v": 47.4
      }
     ]
    },
@@ -3601,382 +4381,110 @@
     ]
    },
    {
-    "crop": "香蕉-其他",
+    "crop": "玉米-甜軟殼",
     "market": "台北二",
-    "date": "115.12.31",
-    "avg": 12.0,
-    "prev_date": "115.12.30",
-    "prev_avg": 27.7,
-    "change_pct": -56.7,
-    "qty": 12.0,
-    "upper": 12.0,
-    "lower": 12.0,
+    "date": "116.01.01",
+    "avg": 33.0,
+    "prev_date": "115.12.31",
+    "prev_avg": 21.3,
+    "change_pct": 54.9,
+    "qty": 21280.0,
+    "upper": 24.2,
+    "lower": 14.3,
     "history": [
      {
       "d": "115.12.22",
-      "v": 12.0
+      "v": 18.7
      },
      {
       "d": "115.12.23",
-      "v": 15.0
+      "v": 16.6
      },
      {
       "d": "115.12.24",
-      "v": 12.0
+      "v": 15.4
      },
      {
       "d": "115.12.25",
-      "v": 18.0
+      "v": 18.5
      },
      {
       "d": "115.12.26",
-      "v": 24.8
+      "v": 19.2
      },
      {
       "d": "115.12.27",
-      "v": 15.0
+      "v": 20.1
      },
      {
       "d": "115.12.29",
-      "v": 32.4
+      "v": 21.4
      },
      {
       "d": "115.12.30",
-      "v": 27.7
+      "v": 29.7
      },
      {
       "d": "115.12.31",
-      "v": 12.0
+      "v": 21.3
+     },
+     {
+      "d": "116.01.01",
+      "v": 33.0
      }
     ]
    },
    {
-    "crop": "玉米-進口",
-    "market": "台北二",
-    "date": "115.12.31",
-    "avg": 173.3,
-    "prev_date": "115.12.30",
-    "prev_avg": 112.1,
-    "change_pct": 54.6,
-    "qty": 124.0,
-    "upper": 180.0,
-    "lower": 29.0,
-    "history": [
-     {
-      "d": "115.12.22",
-      "v": 129.4
-     },
-     {
-      "d": "115.12.23",
-      "v": 172.0
-     },
-     {
-      "d": "115.12.24",
-      "v": 160.0
-     },
-     {
-      "d": "115.12.25",
-      "v": 97.7
-     },
-     {
-      "d": "115.12.26",
-      "v": 156.7
-     },
-     {
-      "d": "115.12.27",
-      "v": 99.1
-     },
-     {
-      "d": "115.12.29",
-      "v": 156.4
-     },
-     {
-      "d": "115.12.30",
-      "v": 112.1
-     },
-     {
-      "d": "115.12.31",
-      "v": 173.3
-     }
-    ]
-   },
-   {
-    "crop": "蕨菜-過貓",
+    "crop": "菜豆-青色",
     "market": "台北一",
-    "date": "115.12.31",
-    "avg": 121.8,
-    "prev_date": "115.12.30",
-    "prev_avg": 79.0,
-    "change_pct": 54.2,
-    "qty": 372.0,
-    "upper": 100.0,
-    "lower": 80.0,
+    "date": "116.01.01",
+    "avg": 90.5,
+    "prev_date": "115.12.31",
+    "prev_avg": 59.3,
+    "change_pct": 52.6,
+    "qty": 1940.0,
+    "upper": 65.0,
+    "lower": 34.3,
     "history": [
      {
       "d": "115.12.22",
-      "v": 94.3
+      "v": 53.0
      },
      {
       "d": "115.12.23",
-      "v": 81.3
+      "v": 82.0
      },
      {
       "d": "115.12.24",
-      "v": 81.6
+      "v": 79.9
      },
      {
       "d": "115.12.25",
-      "v": 85.8
+      "v": 57.6
      },
      {
       "d": "115.12.26",
-      "v": 93.4
+      "v": 61.2
      },
      {
       "d": "115.12.27",
-      "v": 87.2
+      "v": 55.7
      },
      {
       "d": "115.12.29",
-      "v": 103.2
+      "v": 78.5
      },
      {
       "d": "115.12.30",
-      "v": 79.0
+      "v": 87.6
      },
      {
       "d": "115.12.31",
-      "v": 121.8
-     }
-    ]
-   },
-   {
-    "crop": "芥藍菜",
-    "market": "台北二",
-    "date": "115.12.31",
-    "avg": 29.3,
-    "prev_date": "115.12.30",
-    "prev_avg": 63.9,
-    "change_pct": -54.1,
-    "qty": 500.0,
-    "upper": 77.2,
-    "lower": 24.0,
-    "history": [
-     {
-      "d": "115.12.22",
-      "v": 45.4
+      "v": 59.3
      },
      {
-      "d": "115.12.23",
-      "v": 30.5
-     },
-     {
-      "d": "115.12.24",
-      "v": 28.6
-     },
-     {
-      "d": "115.12.25",
-      "v": 24.8
-     },
-     {
-      "d": "115.12.26",
-      "v": 47.4
-     },
-     {
-      "d": "115.12.27",
-      "v": 50.0
-     },
-     {
-      "d": "115.12.29",
-      "v": 48.8
-     },
-     {
-      "d": "115.12.30",
-      "v": 63.9
-     },
-     {
-      "d": "115.12.31",
-      "v": 29.3
-     }
-    ]
-   },
-   {
-    "crop": "韭菜-韭菜花",
-    "market": "台北二",
-    "date": "115.12.31",
-    "avg": 201.1,
-    "prev_date": "115.12.30",
-    "prev_avg": 130.7,
-    "change_pct": 53.9,
-    "qty": 176.0,
-    "upper": 151.0,
-    "lower": 99.4,
-    "history": [
-     {
-      "d": "115.12.22",
-      "v": 133.4
-     },
-     {
-      "d": "115.12.23",
-      "v": 138.1
-     },
-     {
-      "d": "115.12.24",
-      "v": 150.3
-     },
-     {
-      "d": "115.12.25",
-      "v": 145.5
-     },
-     {
-      "d": "115.12.26",
-      "v": 154.0
-     },
-     {
-      "d": "115.12.27",
-      "v": 165.3
-     },
-     {
-      "d": "115.12.29",
-      "v": 152.3
-     },
-     {
-      "d": "115.12.30",
-      "v": 130.7
-     },
-     {
-      "d": "115.12.31",
-      "v": 201.1
-     }
-    ]
-   },
-   {
-    "crop": "萵苣菜-紅捲",
-    "market": "台北一",
-    "date": "115.12.31",
-    "avg": 46.0,
-    "prev_date": "115.12.30",
-    "prev_avg": 30.0,
-    "change_pct": 53.3,
-    "qty": 60.0,
-    "upper": 100.0,
-    "lower": 41.7,
-    "history": [
-     {
-      "d": "115.12.22",
-      "v": 88.3
-     },
-     {
-      "d": "115.12.23",
-      "v": 32.6
-     },
-     {
-      "d": "115.12.24",
-      "v": 36.6
-     },
-     {
-      "d": "115.12.25",
-      "v": 100.0
-     },
-     {
-      "d": "115.12.26",
-      "v": 30.4
-     },
-     {
-      "d": "115.12.27",
-      "v": 35.0
-     },
-     {
-      "d": "115.12.29",
-      "v": 35.6
-     },
-     {
-      "d": "115.12.30",
-      "v": 30.0
-     },
-     {
-      "d": "115.12.31",
-      "v": 46.0
-     }
-    ]
-   },
-   {
-    "crop": "龍眼-龍眼乾帶殼",
-    "market": "台北二",
-    "date": "115.12.31",
-    "avg": 170.4,
-    "prev_date": "115.12.30",
-    "prev_avg": 111.8,
-    "change_pct": 52.4,
-    "qty": 472.0,
-    "upper": 186.7,
-    "lower": 63.0,
-    "history": [
-     {
-      "d": "115.12.22",
-      "v": 100.6
-     },
-     {
-      "d": "115.12.23",
-      "v": 110.8
-     },
-     {
-      "d": "115.12.24",
-      "v": 96.7
-     },
-     {
-      "d": "115.12.25",
-      "v": 101.3
-     },
-     {
-      "d": "115.12.26",
-      "v": 83.9
-     },
-     {
-      "d": "115.12.27",
-      "v": 90.9
-     },
-     {
-      "d": "115.12.29",
-      "v": 132.1
-     },
-     {
-      "d": "115.12.30",
-      "v": 111.8
-     },
-     {
-      "d": "115.12.31",
-      "v": 170.4
-     }
-    ]
-   },
-   {
-    "crop": "椰子-剝殼",
-    "market": "台北一",
-    "date": "115.12.29",
-    "avg": 15.0,
-    "prev_date": "115.12.26",
-    "prev_avg": 31.5,
-    "change_pct": -52.4,
-    "qty": 90.0,
-    "upper": 10.0,
-    "lower": 10.0,
-    "history": [
-     {
-      "d": "115.12.22",
-      "v": 10.0
-     },
-     {
-      "d": "115.12.23",
-      "v": 12.0
-     },
-     {
-      "d": "115.12.26",
-      "v": 31.5
-     },
-     {
-      "d": "115.12.29",
-      "v": 15.0
+      "d": "116.01.01",
+      "v": 90.5
      }
     ]
    },
@@ -4007,13 +4515,293 @@
     ]
    },
    {
+    "crop": "隼人瓜",
+    "market": "台北二",
+    "date": "116.01.01",
+    "avg": 14.6,
+    "prev_date": "115.12.31",
+    "prev_avg": 30.5,
+    "change_pct": -52.1,
+    "qty": 1257.0,
+    "upper": 27.6,
+    "lower": 4.0,
+    "history": [
+     {
+      "d": "115.12.22",
+      "v": 16.7
+     },
+     {
+      "d": "115.12.23",
+      "v": 19.4
+     },
+     {
+      "d": "115.12.24",
+      "v": 17.8
+     },
+     {
+      "d": "115.12.25",
+      "v": 16.1
+     },
+     {
+      "d": "115.12.26",
+      "v": 17.3
+     },
+     {
+      "d": "115.12.27",
+      "v": 16.3
+     },
+     {
+      "d": "115.12.29",
+      "v": 17.6
+     },
+     {
+      "d": "115.12.30",
+      "v": 16.5
+     },
+     {
+      "d": "115.12.31",
+      "v": 30.5
+     },
+     {
+      "d": "116.01.01",
+      "v": 14.6
+     }
+    ]
+   },
+   {
+    "crop": "豌豆-白花",
+    "market": "台北二",
+    "date": "116.01.01",
+    "avg": 91.3,
+    "prev_date": "115.12.31",
+    "prev_avg": 60.2,
+    "change_pct": 51.7,
+    "qty": 51.0,
+    "upper": 80.0,
+    "lower": 30.0,
+    "history": [
+     {
+      "d": "115.12.22",
+      "v": 54.5
+     },
+     {
+      "d": "115.12.23",
+      "v": 56.7
+     },
+     {
+      "d": "115.12.24",
+      "v": 62.1
+     },
+     {
+      "d": "115.12.25",
+      "v": 58.1
+     },
+     {
+      "d": "115.12.26",
+      "v": 83.2
+     },
+     {
+      "d": "115.12.27",
+      "v": 111.4
+     },
+     {
+      "d": "115.12.29",
+      "v": 101.1
+     },
+     {
+      "d": "115.12.30",
+      "v": 88.8
+     },
+     {
+      "d": "115.12.31",
+      "v": 60.2
+     },
+     {
+      "d": "116.01.01",
+      "v": 91.3
+     }
+    ]
+   },
+   {
+    "crop": "橄欖",
+    "market": "台北二",
+    "date": "116.01.01",
+    "avg": 40.0,
+    "prev_date": "115.12.31",
+    "prev_avg": 26.4,
+    "change_pct": 51.5,
+    "qty": 69.0,
+    "upper": 28.0,
+    "lower": 20.0,
+    "history": [
+     {
+      "d": "115.12.22",
+      "v": 24.0
+     },
+     {
+      "d": "115.12.23",
+      "v": 25.0
+     },
+     {
+      "d": "115.12.24",
+      "v": 21.4
+     },
+     {
+      "d": "115.12.25",
+      "v": 25.9
+     },
+     {
+      "d": "115.12.26",
+      "v": 24.6
+     },
+     {
+      "d": "115.12.27",
+      "v": 30.0
+     },
+     {
+      "d": "115.12.29",
+      "v": 28.8
+     },
+     {
+      "d": "115.12.30",
+      "v": 30.0
+     },
+     {
+      "d": "115.12.31",
+      "v": 26.4
+     },
+     {
+      "d": "116.01.01",
+      "v": 40.0
+     }
+    ]
+   },
+   {
+    "crop": "莧菜-紅莧菜",
+    "market": "台北二",
+    "date": "116.01.01",
+    "avg": 20.0,
+    "prev_date": "115.12.31",
+    "prev_avg": 40.0,
+    "change_pct": -50.0,
+    "qty": 219.0,
+    "upper": 53.3,
+    "lower": 32.0,
+    "history": [
+     {
+      "d": "115.12.22",
+      "v": 43.7
+     },
+     {
+      "d": "115.12.23",
+      "v": 47.4
+     },
+     {
+      "d": "115.12.24",
+      "v": 47.2
+     },
+     {
+      "d": "115.12.25",
+      "v": 37.9
+     },
+     {
+      "d": "115.12.26",
+      "v": 34.4
+     },
+     {
+      "d": "115.12.27",
+      "v": 35.6
+     },
+     {
+      "d": "115.12.29",
+      "v": 37.8
+     },
+     {
+      "d": "115.12.30",
+      "v": 34.9
+     },
+     {
+      "d": "115.12.31",
+      "v": 40.0
+     },
+     {
+      "d": "116.01.01",
+      "v": 20.0
+     }
+    ]
+   },
+   {
+    "crop": "雜柑-黃金檸檬",
+    "market": "台北一",
+    "date": "115.12.31",
+    "avg": 30.0,
+    "prev_date": "115.12.26",
+    "prev_avg": 60.0,
+    "change_pct": -50.0,
+    "qty": 60.0,
+    "upper": 80.0,
+    "lower": 60.0,
+    "history": [
+     {
+      "d": "115.12.24",
+      "v": 68.3
+     },
+     {
+      "d": "115.12.25",
+      "v": 67.6
+     },
+     {
+      "d": "115.12.26",
+      "v": 60.0
+     },
+     {
+      "d": "115.12.31",
+      "v": 30.0
+     }
+    ]
+   },
+   {
+    "crop": "蓮霧-巴掌蓮霧",
+    "market": "台北一",
+    "date": "116.01.01",
+    "avg": 199.2,
+    "prev_date": "115.12.31",
+    "prev_avg": 133.3,
+    "change_pct": 49.4,
+    "qty": 10.0,
+    "upper": 180.0,
+    "lower": 180.0,
+    "history": [
+     {
+      "d": "115.12.25",
+      "v": 180.0
+     },
+     {
+      "d": "115.12.29",
+      "v": 228.1
+     },
+     {
+      "d": "115.12.30",
+      "v": 102.4
+     },
+     {
+      "d": "115.12.31",
+      "v": 133.3
+     },
+     {
+      "d": "116.01.01",
+      "v": 199.2
+     }
+    ]
+   },
+   {
     "crop": "茄子-日本種",
     "market": "台北二",
-    "date": "115.12.31",
-    "avg": 23.7,
-    "prev_date": "115.12.30",
-    "prev_avg": 15.6,
-    "change_pct": 51.9,
+    "date": "116.01.01",
+    "avg": 12.0,
+    "prev_date": "115.12.31",
+    "prev_avg": 23.7,
+    "change_pct": -49.4,
     "qty": 199.0,
     "upper": 25.0,
     "lower": 13.6,
@@ -4049,712 +4837,114 @@
      {
       "d": "115.12.31",
       "v": 23.7
-     }
-    ]
-   },
-   {
-    "crop": "奇異果-進口",
-    "market": "台北一",
-    "date": "115.12.31",
-    "avg": 51.9,
-    "prev_date": "115.12.30",
-    "prev_avg": 107.1,
-    "change_pct": -51.5,
-    "qty": 2440.0,
-    "upper": 84.9,
-    "lower": 30.0,
-    "history": [
-     {
-      "d": "115.12.22",
-      "v": 46.6
      },
      {
-      "d": "115.12.23",
-      "v": 48.8
-     },
-     {
-      "d": "115.12.24",
-      "v": 51.6
-     },
-     {
-      "d": "115.12.25",
-      "v": 74.1
-     },
-     {
-      "d": "115.12.26",
-      "v": 64.2
-     },
-     {
-      "d": "115.12.27",
-      "v": 34.2
-     },
-     {
-      "d": "115.12.29",
-      "v": 47.2
-     },
-     {
-      "d": "115.12.30",
-      "v": 107.1
-     },
-     {
-      "d": "115.12.31",
-      "v": 51.9
-     }
-    ]
-   },
-   {
-    "crop": "雜柑-黃金檸檬",
-    "market": "台北一",
-    "date": "115.12.31",
-    "avg": 30.0,
-    "prev_date": "115.12.26",
-    "prev_avg": 60.0,
-    "change_pct": -50.0,
-    "qty": 60.0,
-    "upper": 80.0,
-    "lower": 60.0,
-    "history": [
-     {
-      "d": "115.12.24",
-      "v": 68.3
-     },
-     {
-      "d": "115.12.25",
-      "v": 67.6
-     },
-     {
-      "d": "115.12.26",
-      "v": 60.0
-     },
-     {
-      "d": "115.12.31",
-      "v": 30.0
-     }
-    ]
-   },
-   {
-    "crop": "葡萄柚-紅寶石",
-    "market": "台北二",
-    "date": "115.12.31",
-    "avg": 33.0,
-    "prev_date": "115.12.26",
-    "prev_avg": 22.0,
-    "change_pct": 50.0,
-    "qty": 320.0,
-    "upper": 30.0,
-    "lower": 27.0,
-    "history": [
-     {
-      "d": "115.12.22",
-      "v": 29.4
-     },
-     {
-      "d": "115.12.23",
-      "v": 24.8
-     },
-     {
-      "d": "115.12.26",
-      "v": 22.0
-     },
-     {
-      "d": "115.12.31",
-      "v": 33.0
-     }
-    ]
-   },
-   {
-    "crop": "絲瓜-其他",
-    "market": "台北一",
-    "date": "115.12.31",
-    "avg": 75.8,
-    "prev_date": "115.12.30",
-    "prev_avg": 50.6,
-    "change_pct": 49.8,
-    "qty": 469.0,
-    "upper": 51.6,
-    "lower": 24.0,
-    "history": [
-     {
-      "d": "115.12.22",
-      "v": 35.0
-     },
-     {
-      "d": "115.12.23",
-      "v": 35.9
-     },
-     {
-      "d": "115.12.24",
-      "v": 54.3
-     },
-     {
-      "d": "115.12.25",
-      "v": 36.6
-     },
-     {
-      "d": "115.12.26",
-      "v": 47.7
-     },
-     {
-      "d": "115.12.27",
-      "v": 43.5
-     },
-     {
-      "d": "115.12.29",
-      "v": 97.0
-     },
-     {
-      "d": "115.12.30",
-      "v": 50.6
-     },
-     {
-      "d": "115.12.31",
-      "v": 75.8
-     }
-    ]
-   },
-   {
-    "crop": "鵲豆-肉豆",
-    "market": "台北二",
-    "date": "115.12.31",
-    "avg": 52.4,
-    "prev_date": "115.12.30",
-    "prev_avg": 35.0,
-    "change_pct": 49.7,
-    "qty": 24.0,
-    "upper": 50.0,
-    "lower": 45.0,
-    "history": [
-     {
-      "d": "115.12.22",
-      "v": 47.1
-     },
-     {
-      "d": "115.12.23",
-      "v": 46.8
-     },
-     {
-      "d": "115.12.24",
-      "v": 45.5
-     },
-     {
-      "d": "115.12.26",
-      "v": 40.0
-     },
-     {
-      "d": "115.12.27",
-      "v": 40.0
-     },
-     {
-      "d": "115.12.29",
-      "v": 37.5
-     },
-     {
-      "d": "115.12.30",
-      "v": 35.0
-     },
-     {
-      "d": "115.12.31",
-      "v": 52.4
-     }
-    ]
-   },
-   {
-    "crop": "秀珍菇",
-    "market": "台北二",
-    "date": "115.12.31",
-    "avg": 102.6,
-    "prev_date": "115.12.30",
-    "prev_avg": 204.0,
-    "change_pct": -49.7,
-    "qty": 117.0,
-    "upper": 108.9,
-    "lower": 107.0,
-    "history": [
-     {
-      "d": "115.12.22",
-      "v": 107.4
-     },
-     {
-      "d": "115.12.23",
-      "v": 104.4
-     },
-     {
-      "d": "115.12.24",
-      "v": 104.7
-     },
-     {
-      "d": "115.12.25",
-      "v": 115.6
-     },
-     {
-      "d": "115.12.26",
-      "v": 110.7
-     },
-     {
-      "d": "115.12.27",
-      "v": 105.9
-     },
-     {
-      "d": "115.12.29",
-      "v": 115.1
-     },
-     {
-      "d": "115.12.30",
-      "v": 204.0
-     },
-     {
-      "d": "115.12.31",
-      "v": 102.6
+      "d": "116.01.01",
+      "v": 12.0
      }
     ]
    },
    {
     "crop": "辣椒-其他",
-    "market": "台北二",
-    "date": "115.12.31",
-    "avg": 20.0,
-    "prev_date": "115.12.30",
-    "prev_avg": 39.0,
-    "change_pct": -48.7,
-    "qty": 25.0,
-    "upper": 60.0,
-    "lower": 55.0,
-    "history": [
-     {
-      "d": "115.12.22",
-      "v": 57.4
-     },
-     {
-      "d": "115.12.23",
-      "v": 50.7
-     },
-     {
-      "d": "115.12.24",
-      "v": 35.5
-     },
-     {
-      "d": "115.12.25",
-      "v": 33.5
-     },
-     {
-      "d": "115.12.26",
-      "v": 28.0
-     },
-     {
-      "d": "115.12.29",
-      "v": 54.0
-     },
-     {
-      "d": "115.12.30",
-      "v": 39.0
-     },
-     {
-      "d": "115.12.31",
-      "v": 20.0
-     }
-    ]
-   },
-   {
-    "crop": "西瓜-其他",
-    "market": "台北二",
-    "date": "115.12.31",
-    "avg": 47.5,
-    "prev_date": "115.12.29",
-    "prev_avg": 92.1,
-    "change_pct": -48.4,
-    "qty": 18.0,
-    "upper": 150.0,
-    "lower": 150.0,
-    "history": [
-     {
-      "d": "115.12.22",
-      "v": 150.0
-     },
-     {
-      "d": "115.12.24",
-      "v": 61.2
-     },
-     {
-      "d": "115.12.29",
-      "v": 92.1
-     },
-     {
-      "d": "115.12.31",
-      "v": 47.5
-     }
-    ]
-   },
-   {
-    "crop": "蕨菜-山蘇",
-    "market": "台北二",
-    "date": "115.12.31",
-    "avg": 85.0,
-    "prev_date": "115.12.30",
-    "prev_avg": 160.0,
-    "change_pct": -46.9,
-    "qty": 37.0,
-    "upper": 230.0,
-    "lower": 95.0,
-    "history": [
-     {
-      "d": "115.12.22",
-      "v": 184.6
-     },
-     {
-      "d": "115.12.24",
-      "v": 112.8
-     },
-     {
-      "d": "115.12.25",
-      "v": 230.0
-     },
-     {
-      "d": "115.12.26",
-      "v": 179.5
-     },
-     {
-      "d": "115.12.27",
-      "v": 230.0
-     },
-     {
-      "d": "115.12.29",
-      "v": 196.0
-     },
-     {
-      "d": "115.12.30",
-      "v": 160.0
-     },
-     {
-      "d": "115.12.31",
-      "v": 85.0
-     }
-    ]
-   },
-   {
-    "crop": "蛋黃果-仙桃",
-    "market": "台北二",
-    "date": "115.12.26",
-    "avg": 8.0,
-    "prev_date": "115.12.25",
-    "prev_avg": 15.0,
-    "change_pct": -46.7,
-    "qty": 71.0,
-    "upper": 27.0,
-    "lower": 19.0,
-    "history": [
-     {
-      "d": "115.12.22",
-      "v": 24.5
-     },
-     {
-      "d": "115.12.23",
-      "v": 18.0
-     },
-     {
-      "d": "115.12.24",
-      "v": 10.0
-     },
-     {
-      "d": "115.12.25",
-      "v": 15.0
-     },
-     {
-      "d": "115.12.26",
-      "v": 8.0
-     }
-    ]
-   },
-   {
-    "crop": "櫻桃-進口",
-    "market": "台北二",
-    "date": "115.12.31",
-    "avg": 271.4,
-    "prev_date": "115.12.30",
-    "prev_avg": 504.0,
-    "change_pct": -46.2,
-    "qty": 1147.0,
-    "upper": 648.9,
-    "lower": 143.4,
-    "history": [
-     {
-      "d": "115.12.22",
-      "v": 333.5
-     },
-     {
-      "d": "115.12.23",
-      "v": 404.4
-     },
-     {
-      "d": "115.12.24",
-      "v": 522.4
-     },
-     {
-      "d": "115.12.25",
-      "v": 231.7
-     },
-     {
-      "d": "115.12.26",
-      "v": 284.2
-     },
-     {
-      "d": "115.12.27",
-      "v": 371.3
-     },
-     {
-      "d": "115.12.29",
-      "v": 236.7
-     },
-     {
-      "d": "115.12.30",
-      "v": 504.0
-     },
-     {
-      "d": "115.12.31",
-      "v": 271.4
-     }
-    ]
-   },
-   {
-    "crop": "南瓜-其他",
-    "market": "台北二",
-    "date": "115.12.31",
-    "avg": 13.5,
-    "prev_date": "115.12.29",
-    "prev_avg": 25.0,
-    "change_pct": -46.0,
-    "qty": 59.0,
-    "upper": 15.0,
-    "lower": 15.0,
-    "history": [
-     {
-      "d": "115.12.25",
-      "v": 15.0
-     },
-     {
-      "d": "115.12.27",
-      "v": 10.0
-     },
-     {
-      "d": "115.12.29",
-      "v": 25.0
-     },
-     {
-      "d": "115.12.31",
-      "v": 13.5
-     }
-    ]
-   },
-   {
-    "crop": "西瓜-其他",
     "market": "台北一",
-    "date": "115.12.31",
-    "avg": 116.9,
-    "prev_date": "115.12.30",
-    "prev_avg": 80.2,
-    "change_pct": 45.8,
-    "qty": 910.0,
-    "upper": 106.9,
-    "lower": 36.9,
+    "date": "116.01.01",
+    "avg": 83.9,
+    "prev_date": "115.12.31",
+    "prev_avg": 165.1,
+    "change_pct": -49.2,
+    "qty": 125.0,
+    "upper": 114.0,
+    "lower": 58.4,
     "history": [
      {
       "d": "115.12.22",
-      "v": 65.0
+      "v": 82.5
      },
      {
       "d": "115.12.23",
-      "v": 40.4
+      "v": 143.2
      },
      {
       "d": "115.12.24",
-      "v": 69.7
+      "v": 123.9
      },
      {
       "d": "115.12.25",
-      "v": 40.8
+      "v": 91.7
      },
      {
       "d": "115.12.26",
-      "v": 120.0
+      "v": 88.9
      },
      {
       "d": "115.12.27",
-      "v": 90.0
+      "v": 137.7
      },
      {
       "d": "115.12.29",
-      "v": 58.5
+      "v": 62.2
      },
      {
       "d": "115.12.30",
-      "v": 80.2
+      "v": 140.9
      },
      {
       "d": "115.12.31",
-      "v": 116.9
+      "v": 165.1
+     },
+     {
+      "d": "116.01.01",
+      "v": 83.9
      }
     ]
    },
    {
-    "crop": "木瓜-日昇種",
+    "crop": "牛蒡",
     "market": "台北一",
-    "date": "115.12.31",
-    "avg": 147.5,
-    "prev_date": "115.12.30",
-    "prev_avg": 101.4,
-    "change_pct": 45.5,
-    "qty": 592.0,
-    "upper": 141.6,
-    "lower": 51.4,
+    "date": "116.01.01",
+    "avg": 18.0,
+    "prev_date": "115.12.31",
+    "prev_avg": 35.4,
+    "change_pct": -49.2,
+    "qty": 140.0,
+    "upper": 45.0,
+    "lower": 45.0,
     "history": [
      {
       "d": "115.12.22",
-      "v": 87.0
+      "v": 45.0
      },
-     {
-      "d": "115.12.24",
-      "v": 145.0
-     },
-     {
-      "d": "115.12.25",
-      "v": 85.1
-     },
-     {
-      "d": "115.12.26",
-      "v": 100.4
-     },
-     {
-      "d": "115.12.27",
-      "v": 84.5
-     },
-     {
-      "d": "115.12.29",
-      "v": 84.8
-     },
-     {
-      "d": "115.12.30",
-      "v": 101.4
-     },
-     {
-      "d": "115.12.31",
-      "v": 147.5
-     }
-    ]
-   },
-   {
-    "crop": "紅毛丹",
-    "market": "台北二",
-    "date": "115.12.29",
-    "avg": 87.4,
-    "prev_date": "115.12.27",
-    "prev_avg": 160.0,
-    "change_pct": -45.4,
-    "qty": 4.0,
-    "upper": 160.0,
-    "lower": 160.0,
-    "history": [
-     {
-      "d": "115.12.27",
-      "v": 160.0
-     },
-     {
-      "d": "115.12.29",
-      "v": 87.4
-     }
-    ]
-   },
-   {
-    "crop": "茼蒿-山茼蒿",
-    "market": "台北一",
-    "date": "115.12.31",
-    "avg": 64.4,
-    "prev_date": "115.12.30",
-    "prev_avg": 44.4,
-    "change_pct": 45.0,
-    "qty": 3103.0,
-    "upper": 54.6,
-    "lower": 18.6,
-    "history": [
-     {
-      "d": "115.12.22",
-      "v": 32.4
-     },
-     {
-      "d": "115.12.23",
-      "v": 33.5
-     },
-     {
-      "d": "115.12.24",
-      "v": 41.6
-     },
-     {
-      "d": "115.12.25",
-      "v": 41.6
-     },
-     {
-      "d": "115.12.26",
-      "v": 47.2
-     },
-     {
-      "d": "115.12.27",
-      "v": 57.3
-     },
-     {
-      "d": "115.12.29",
-      "v": 55.0
-     },
-     {
-      "d": "115.12.30",
-      "v": 44.4
-     },
-     {
-      "d": "115.12.31",
-      "v": 64.4
-     }
-    ]
-   },
-   {
-    "crop": "芹菜-西洋芹菜",
-    "market": "台北二",
-    "date": "115.12.31",
-    "avg": 25.2,
-    "prev_date": "115.12.30",
-    "prev_avg": 17.4,
-    "change_pct": 44.8,
-    "qty": 72.0,
-    "upper": 30.0,
-    "lower": 30.0,
-    "history": [
      {
       "d": "115.12.23",
       "v": 30.0
      },
      {
       "d": "115.12.24",
-      "v": 27.4
+      "v": 21.9
      },
      {
       "d": "115.12.25",
-      "v": 27.9
-     },
-     {
-      "d": "115.12.26",
-      "v": 29.3
+      "v": 18.0
      },
      {
       "d": "115.12.27",
-      "v": 32.7
+      "v": 45.0
      },
      {
       "d": "115.12.29",
-      "v": 22.5
+      "v": 20.0
      },
      {
       "d": "115.12.30",
-      "v": 17.4
+      "v": 21.4
      },
      {
       "d": "115.12.31",
-      "v": 25.2
+      "v": 35.4
+     },
+     {
+      "d": "116.01.01",
+      "v": 18.0
      }
     ]
    }
